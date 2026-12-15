@@ -547,6 +547,26 @@ section{padding:64px 0}
   .hero .motif{right:2vw;width:min(70vh,46vw);opacity:.5}
 }
 @media (max-width:760px){.hero h2.h-en{font-size:34px}.hero .h-jp{font-size:14px;margin-top:14px;letter-spacing:.2em}.hero .kicker b{display:block;border:0;margin:0 0 4px}.hero .lead-en{font-size:10px}}
+/* media band: taller, with heading */
+.mq{height:124px;background:rgba(8,20,54,.92)}
+.hero-news,.scroll{bottom:124px}
+.hero .copy{top:calc(50% - 62px)}
+.mq-lb{font-size:17px;padding:0 26px 0 30px}
+.mq-lb small{font-size:12px;font-weight:700;color:#fff;margin-top:4px;letter-spacing:.06em}
+.mq-rows{gap:12px}
+.mq-t a,.mq-t .mq-i{font-size:14.5px;padding:7px 18px;margin:0 7px;border-radius:5px}
+.mq-t .lg{padding:5px 14px}.mq-t .lg img{height:28px;max-width:180px}
+.mq-c{font-size:11px;padding:3px 12px}
+@media (max-width:760px){
+  .mq{height:138px;flex-direction:column}
+  .hero-news{bottom:138px}
+  .hero .copy{top:calc(50% - 100px)}
+  .mq-lb{display:flex;flex-direction:row;align-items:baseline;gap:10px;justify-content:flex-start;border-right:0;border-bottom:1px solid rgba(255,255,255,.14);padding:7px 14px 6px;font-size:12px}
+  .mq-lb small{font-size:12px;margin:0}
+  .mq-rows{gap:8px;flex:1}
+  .mq-t a,.mq-t .mq-i{font-size:13.5px;padding:6px 14px}
+}
+@media (max-width:760px){.hero{height:calc(90vh - 80px);min-height:560px}.hero .copy{top:calc(50% - 78px)}.hero .lead-en{display:none}.hero .kicker b{display:inline;border-right:1px solid rgba(255,255,255,.4);margin-right:10px;padding-right:10px}}
 /* ===== photo slots ===== */
 .th.has-ph{background-size:cover!important;background-position:center!important}
 .th.has-ph::before,.th.has-ph::after{display:none!important}
@@ -627,14 +647,14 @@ section{padding:64px 0}
     </svg>
   </div>
   <div class="copy">
-    <p class="kicker"><b>YOKOHAMA, JAPAN</b>EXPERIENCE × MEDIA × ADVERTISING</p>
+    <p class="kicker"><b>JAPAN</b>EXPERIENCE × MEDIA × ADVERTISING</p>
     <h2 class="h-en">Creating Reasons<br>to <em>Gather.</em></h2>
     <p class="h-jp">人が動く理由を、つくる。</p>
     <p class="lead">イベント、メディア、広告、デジタル。あらゆる接点をひとつの戦略でつなぎ、ブランドと生活者の関係を設計します。<span class="lead-en">An integrated communication company from Japan.</span></p>
     <div class="cheers" aria-hidden="true"><ul><li>Event</li><li>Media</li><li>Advertising</li><li>Digital</li><li>Creative</li><li>Event</li></ul></div>
   </div>
-  <div class="mq" aria-label="取材メディア">
-    <div class="mq-lb">MEDIA<small>取材メディア</small></div>
+  <div class="mq" aria-label="取材依頼実績（一例）">
+    <div class="mq-lb">MEDIA<small>取材依頼実績（一例）</small></div>
     <div class="mq-rows">
       <div class="mq-row"><div class="mq-t"><span class="mq-c">TV</span><a href="https://www.ntv.co.jp/zip/" target="_blank" rel="noopener">日本テレビ「ZIP!」</a><a href="https://www.ntv.co.jp/zero/" target="_blank" rel="noopener">日本テレビ「news zero」</a><a href="https://www.ntv.co.jp/hirunan/" target="_blank" rel="noopener">日本テレビ「ヒルナンデス！」</a><a href="https://www.ntv.co.jp/shuichi/" target="_blank" rel="noopener">日本テレビ「シューイチ」</a><a href="https://www.fujitv.co.jp/meza/" target="_blank" rel="noopener">フジテレビ「めざましテレビ」</a><a href="https://www.fujitv.co.jp/" target="_blank" rel="noopener">フジテレビ「めざまし8」</a><a href="https://www.fujitv.co.jp/livenews_it/" target="_blank" rel="noopener">フジテレビ「Live News イット！」</a><a href="https://www.fujitv.co.jp/" target="_blank" rel="noopener">フジテレビ「かまいまち」</a><a href="https://www.tbs.co.jp/brunch/" target="_blank" rel="noopener">TBS「王様のブランチ」</a><a href="https://www.tbs.co.jp/n-st/" target="_blank" rel="noopener">TBS「Nスタ」</a><a href="https://www.tbs.co.jp/monitoring/" target="_blank" rel="noopener">TBS「モニタリング」</a><a href="https://www.ytv.co.jp/miyaneya/" target="_blank" rel="noopener">読売テレビ「情報ライブ ミヤネ屋」</a><a href="https://www.tv-tokyo.co.jp/ietsuite/" target="_blank" rel="noopener">テレビ東京「家、ついて行ってイイですか？」</a><a href="https://www.nhk.or.jp/" target="_blank" rel="noopener">NHK「所さん！事件ですよ」</a><a href="https://www.nhk.or.jp/utsunomiya/" target="_blank" rel="noopener">NHK宇都宮放送局</a><a href="https://www.tv-sdt.co.jp/" target="_blank" rel="noopener">静岡第一テレビ「every.しずおか」</a><span class="mq-c">RADIO</span><a href="https://www.fmfuji.jp/" target="_blank" rel="noopener">FM FUJI「ACTUS」</a><a href="https://www.bayfm.co.jp/" target="_blank" rel="noopener">BAYFM「リゾートウェザー」</a><span class="mq-i">茅ヶ崎FM</span></div></div>
       <div class="mq-row rev"><div class="mq-t"><span class="mq-c">PRESS</span><a href="https://mainichi.jp/" target="_blank" rel="noopener">毎日新聞</a><a href="https://www.kanaloco.jp/" target="_blank" rel="noopener">神奈川新聞／カナロコ</a><a href="https://www.jomo-news.co.jp/" target="_blank" rel="noopener">上毛新聞「ぱれっと」</a><a href="https://www.nikkansports.com/" target="_blank" rel="noopener">日刊スポーツ</a><a href="https://www.townnews.co.jp/" target="_blank" rel="noopener">タウンニュース</a><span class="mq-i">よみうりタウンニュース</span><span class="mq-i">シティライフ</span><a href="https://www.tama-monorail.co.jp/" target="_blank" rel="noopener">たまモノ</a><a href="https://minatomirai21.com/" target="_blank" rel="noopener">みなとみらい21公式サイト</a><a href="https://goguynet.jp/" target="_blank" rel="noopener">号外NET</a><span class="mq-c">WEB</span><a href="https://motto-taiwan.com/" target="_blank" rel="noopener">もっと台湾</a><a href="https://tachikawa.keizai.biz/" target="_blank" rel="noopener">立川経済新聞</a><a href="https://kofu.keizai.biz/" target="_blank" rel="noopener">甲府経済新聞</a><a href="https://chiba.keizai.biz/" target="_blank" rel="noopener">千葉経済新聞</a><a href="https://chiba.mypl.net/" target="_blank" rel="noopener">まいぷれ千葉市</a><a href="https://iine-tachikawa.net/" target="_blank" rel="noopener">いいね！立川</a><span class="mq-i">MONOLAB</span><a href="https://www.timeout.jp/tokyo/ja" target="_blank" rel="noopener">タイムアウト東京</a><a href="https://www.walkerplus.com/" target="_blank" rel="noopener">ウォーカープラス</a><a href="https://www.enjoytokyo.jp/" target="_blank" rel="noopener">レッツエンジョイ東京</a><a href="https://chibatopi.jp/" target="_blank" rel="noopener">ちばとぴ！</a><span class="mq-i">Lien Web</span><a href="https://ikebukuro.keizai.biz/" target="_blank" rel="noopener">池袋経済新聞</a><a href="https://www.fashion-press.net/" target="_blank" rel="noopener">Fashion Press</a><span class="mq-i">Cinderella Fit</span><a href="https://www.iwafu.com/" target="_blank" rel="noopener">iwafu</a><span class="mq-i">Atlas Log</span></div></div>
