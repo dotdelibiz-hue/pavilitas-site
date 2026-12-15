@@ -476,6 +476,30 @@ section{padding:64px 0}
 .hero .copy{top:calc(50% - 38px)}
 @media (max-width:760px){.mq{height:66px}.mq-lb{padding:0 12px 0 14px;font-size:11px}.mq-lb small{font-size:9px}.mq-t a,.mq-t .mq-i{font-size:12px;padding:2px 12px}.hero-news,.scroll{bottom:66px}}
 @media (prefers-reduced-motion:reduce){.mq-row{overflow-x:auto}}
+/* media plates (logo-like) */
+.mq{height:92px}.hero-news,.scroll{bottom:92px}.hero .copy{top:calc(50% - 46px)}
+.mq-rows{gap:8px}
+.mq-t a,.mq-t .mq-i{background:#fff;color:var(--navy-dd);border-radius:4px;padding:4px 14px;margin:0 6px;font-size:12.5px;font-weight:700;letter-spacing:.02em;line-height:1.5;box-shadow:0 1px 0 rgba(0,0,0,.25)}
+.mq-t a::after,.mq-t .mq-i::after{display:none}
+.mq-t a:nth-of-type(3n+1),.mq-t .mq-i:nth-of-type(3n+1){font-family:"Noto Serif JP",serif}
+.mq-t a:nth-of-type(4n+2){background:var(--gold-l)}
+.mq-t a:nth-of-type(5n+3){background:var(--navy);color:#fff;border:1px solid rgba(255,255,255,.5)}
+.mq-t a:hover{color:var(--navy);background:var(--gold);text-decoration:none}
+.mq-c{margin:0 8px 0 20px}
+@media (max-width:760px){.mq{height:84px}.hero-news,.scroll{bottom:84px}.mq-t a,.mq-t .mq-i{font-size:11.5px;padding:3px 10px}}
+/* now-open bar: icon + heading, compact */
+.hero-news{width:min(640px,92vw)}
+.hero-news .lb{flex-direction:column;gap:4px;font-family:"Noto Sans JP",sans-serif;font-size:11px;letter-spacing:.08em;padding:0 20px;line-height:1.35}
+.hero-news a{padding:16px 22px;font-size:14px;gap:14px;line-height:1.6}
+@media (max-width:760px){
+  .hero-news{width:100%}
+  .hero-news .lb{display:flex;padding:0 12px;font-size:10px}
+  .hero-news .lb svg{width:18px;height:18px}
+  .hero-news a{padding:9px 12px;font-size:12.5px;gap:8px;line-height:1.5}
+  .hero-news .tag{display:none}
+}
+.mq-t .lg{padding:3px 12px;background:#fff!important;border:0!important}
+.mq-t .lg img{height:22px;width:auto;max-width:150px;object-fit:contain;display:block}
 /* ===== photo slots ===== */
 .th.has-ph{background-size:cover!important;background-position:center!important}
 .th.has-ph::before,.th.has-ph::after{display:none!important}
@@ -568,7 +592,7 @@ section{padding:64px 0}
   </div>
   <p class="scroll">SCROLL</p>
   <div class="hero-news">
-    <div class="lb">NOW<br>OPEN</div>
+    <div class="lb"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/><circle cx="12" cy="15.5" r="2.2" fill="currentColor" stroke="none"/></svg><span>開催中<br>イベント</span></div>
     <a href="#news"><span class="tag">イベント情報</span><span>千葉クリスマスマーケット2026 開催中（12/11〜12/25・千葉市中央公園）</span><span class="ar">→</span></a>
   </div>
 </div>
@@ -860,6 +884,8 @@ section{padding:64px 0}
 document.querySelectorAll('.th').forEach(t=>{const k=t.dataset.ph||(([...t.classList].find(c=>c.indexOf('art-')===0)||'').slice(4));if(PHOTOS.includes(k)){t.style.backgroundImage=ov+'url(assets/photos/'+k+'.jpg)';t.classList.add('has-ph')}});
 if(PHOTOS.includes('hero')){const h=document.querySelector('.hero');h.style.backgroundImage='linear-gradient(90deg,rgba(8,20,54,.88),rgba(13,31,82,.55)),url(assets/photos/hero.jpg)';h.classList.add('has-ph')}})();
 // media marquee: duplicate track for seamless loop
+// real logos: put assets/media/mNN.png and list the ids here (m01 = first TV item ... m46 = last WEB item)
+(function(){const LOGOS=[];document.querySelectorAll('.mq-t a,.mq-t .mq-i').forEach((el,i)=>{const k='m'+String(i+1).padStart(2,'0');el.dataset.lg=k;if(LOGOS.includes(k)){const n=el.textContent;el.innerHTML='<img src="assets/media/'+k+'.png" alt="'+n+'">';el.title=n;el.classList.add('lg')}})})();
 document.querySelectorAll('.mq-t').forEach(t=>{t.innerHTML+=t.innerHTML;});
 // emblem petals (8 scallops like the logo)
 (function(){const g=document.getElementById('petals');const ns='http://www.w3.org/2000/svg';
