@@ -569,6 +569,9 @@ section{padding:64px 0}
 @media (max-width:760px){.hero{height:calc(90vh - 80px);min-height:560px}.hero .copy{top:calc(50% - 78px)}.hero .lead-en{display:none}.hero .kicker b{display:inline;border-right:1px solid rgba(255,255,255,.4);margin-right:10px;padding-right:10px}}
 /* no sparkle */
 .hero .lights,.hero .garland{display:none!important}
+/* taller mobile hero */
+@media (max-width:760px){.hero{height:calc(100vh - 80px);height:calc(100svh - 80px);min-height:640px}.hero .copy{top:calc(50% - 96px)}.hero .kicker{margin-bottom:28px}.hero h2.h-en{font-size:38px;line-height:1.2}.hero .h-jp{margin-top:24px}.hero .lead{margin-top:26px;font-size:13.5px;line-height:1.95}}
+@media (max-width:760px){.menu-fab{bottom:206px!important;transition:bottom .35s}body.fab-low .menu-fab{bottom:18px!important}}
 /* ===== photo slots ===== */
 .th.has-ph{background-size:cover!important;background-position:center!important}
 .th.has-ph::before,.th.has-ph::after{display:none!important}
@@ -959,6 +962,7 @@ if(PHOTOS.includes('hero')){const h=document.querySelector('.hero');h.style.back
 // real logos: put assets/media/mNN.png and list the ids here (m01 = first TV item ... m46 = last WEB item)
 (function(){const LOGOS=[];document.querySelectorAll('.mq-t a,.mq-t .mq-i').forEach((el,i)=>{const k='m'+String(i+1).padStart(2,'0');el.dataset.lg=k;if(LOGOS.includes(k)){const n=el.textContent;el.innerHTML='<img src="assets/media/'+k+'.png" alt="'+n+'">';el.title=n;el.classList.add('lg')}})})();
 document.querySelectorAll('.mq-t').forEach(t=>{t.innerHTML+=t.innerHTML;});
+(function(){const f=()=>document.body.classList.toggle('fab-low',scrollY>260);addEventListener('scroll',f,{passive:true});f()})();
 // emblem petals (8 scallops like the logo)
 (function(){const g=document.getElementById('petals');const ns='http://www.w3.org/2000/svg';
 for(let i=0;i<8;i++){const a=i*Math.PI/4;const c=document.createElementNS(ns,'circle');c.setAttribute('cx',100+82*Math.cos(a));c.setAttribute('cy',100+82*Math.sin(a));c.setAttribute('r',30);g.appendChild(c);}
