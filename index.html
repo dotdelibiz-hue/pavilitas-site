@@ -528,6 +528,25 @@ section{padding:64px 0}
   .mq-c{margin-left:12px}
   .menu-fab{left:auto!important;right:14px!important;bottom:18px!important;width:60px!important;height:60px!important;font-size:11px!important}
 }
+/* ===== first view: global look with Japanese accents ===== */
+.seig{position:absolute;inset:0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='40'%3E%3Cg fill='%2312296c' stroke='%23e3b530' stroke-width='1'%3E%3Ccircle cx='0' cy='0' r='39'/%3E%3Ccircle cx='0' cy='0' r='30'/%3E%3Ccircle cx='0' cy='0' r='21'/%3E%3Ccircle cx='0' cy='0' r='12'/%3E%3Ccircle cx='80' cy='0' r='39'/%3E%3Ccircle cx='80' cy='0' r='30'/%3E%3Ccircle cx='80' cy='0' r='21'/%3E%3Ccircle cx='80' cy='0' r='12'/%3E%3Ccircle cx='40' cy='20' r='39'/%3E%3Ccircle cx='40' cy='20' r='30'/%3E%3Ccircle cx='40' cy='20' r='21'/%3E%3Ccircle cx='40' cy='20' r='12'/%3E%3Ccircle cx='0' cy='40' r='39'/%3E%3Ccircle cx='0' cy='40' r='30'/%3E%3Ccircle cx='0' cy='40' r='21'/%3E%3Ccircle cx='0' cy='40' r='12'/%3E%3Ccircle cx='80' cy='40' r='39'/%3E%3Ccircle cx='80' cy='40' r='30'/%3E%3Ccircle cx='80' cy='40' r='21'/%3E%3Ccircle cx='80' cy='40' r='12'/%3E%3Ccircle cx='40' cy='60' r='39'/%3E%3Ccircle cx='40' cy='60' r='30'/%3E%3Ccircle cx='40' cy='60' r='21'/%3E%3Ccircle cx='40' cy='60' r='12'/%3E%3C/g%3E%3C/svg%3E");background-size:80px 40px;opacity:.28;-webkit-mask-image:linear-gradient(200deg,transparent 30%,#000 100%);mask-image:linear-gradient(200deg,transparent 30%,#000 100%);pointer-events:none}
+.hero .kicker b{font-weight:700;color:#fff;margin-right:14px;padding-right:14px;border-right:1px solid rgba(255,255,255,.4)}
+.hero h2.h-en{font-family:Cinzel,serif;font-weight:500;font-size:clamp(34px,5vw,76px);line-height:1.14;letter-spacing:.04em;text-transform:none}
+.hero h2.h-en em{font-style:normal;color:var(--gold)}
+.hero .h-jp{font-family:"Noto Serif JP",serif;font-size:clamp(15px,1.5vw,20px);letter-spacing:.3em;margin-top:22px;display:flex;align-items:center;gap:16px}
+.hero .h-jp::before{content:"";width:44px;height:1px;background:var(--gold)}
+.hero .lead{margin-top:18px;max-width:560px}
+.hero .lead-en{display:block;margin-top:6px;font-family:Cinzel,serif;font-size:12px;letter-spacing:.18em;color:var(--gold-l)}
+.hero .cheers{display:none}
+.hero .h-v{display:none}
+@media (min-width:1200px){
+  .hero .h-jp{display:none}
+  .hero .h-v{display:block;position:absolute;right:max(3.4vw,36px);top:44%;transform:translateY(-50%);z-index:2;writing-mode:vertical-rl;white-space:nowrap;font-family:"Noto Serif JP",serif;font-size:clamp(20px,1.7vw,26px);line-height:2;letter-spacing:.5em;color:#fff;text-shadow:0 2px 14px rgba(8,20,54,.95),0 0 4px rgba(8,20,54,.8)}
+  .hero .h-v span{display:block}
+  .hero .h-v span:last-child{padding-top:2.4em}
+  .hero .motif{right:2vw;width:min(70vh,46vw);opacity:.5}
+}
+@media (max-width:760px){.hero h2.h-en{font-size:34px}.hero .h-jp{font-size:14px;margin-top:14px;letter-spacing:.2em}.hero .kicker b{display:block;border:0;margin:0 0 4px}.hero .lead-en{font-size:10px}}
 /* ===== photo slots ===== */
 .th.has-ph{background-size:cover!important;background-position:center!important}
 .th.has-ph::before,.th.has-ph::after{display:none!important}
@@ -596,7 +615,9 @@ section{padding:64px 0}
       <circle cx="1170" cy="42" r="3"/><circle cx="1260" cy="50" r="3"/><circle cx="1350" cy="42" r="3"/>
     </g>
   </svg>
+  <div class="seig" aria-hidden="true"></div>
   <div class="lights" id="lights" aria-hidden="true"></div>
+  <p class="h-v" aria-hidden="true"><span>人が動く理由を、</span><span>つくる。</span></p>
   <div class="motif" aria-hidden="true">
     <svg viewBox="0 0 200 200">
       <circle cx="100" cy="100" r="98" fill="none" stroke="#e3b530" stroke-width="1.2" opacity=".55"/>
@@ -606,9 +627,10 @@ section{padding:64px 0}
     </svg>
   </div>
   <div class="copy">
-    <p class="kicker">EXPERIENCE × MEDIA × ADVERTISING</p>
-    <h2><span style="white-space:nowrap">人が動く<em>理由</em>を、</span><br>つくる。</h2>
-    <p class="lead">イベント、メディア、広告、デジタル。<br>Pavilitasは、あらゆる接点をひとつの戦略でつなぎ、ブランドと生活者の関係を設計するコミュニケーションカンパニーです。</p>
+    <p class="kicker"><b>YOKOHAMA, JAPAN</b>EXPERIENCE × MEDIA × ADVERTISING</p>
+    <h2 class="h-en">Creating Reasons<br>to <em>Gather.</em></h2>
+    <p class="h-jp">人が動く理由を、つくる。</p>
+    <p class="lead">イベント、メディア、広告、デジタル。あらゆる接点をひとつの戦略でつなぎ、ブランドと生活者の関係を設計します。<span class="lead-en">An integrated communication company from Japan.</span></p>
     <div class="cheers" aria-hidden="true"><ul><li>Event</li><li>Media</li><li>Advertising</li><li>Digital</li><li>Creative</li><li>Event</li></ul></div>
   </div>
   <div class="mq" aria-label="取材メディア">
