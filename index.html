@@ -330,6 +330,49 @@ section{padding:130px 0}
   .co-logo{padding:40px}
   .ft .copy{flex-direction:column;gap:6px}
 }
+
+/* ===== Blues Mobile inspired parts ===== */
+.corner-ct{position:fixed;top:0;right:0;width:150px;height:150px;border-radius:0 0 0 150px;background:var(--navy);color:#fff;z-index:60;display:flex;align-items:flex-start;justify-content:flex-end;padding:42px 26px 0 0;font-family:Cinzel,serif;font-weight:700;letter-spacing:.14em;font-size:15px;transition:background .3s,transform .3s}
+.corner-ct:hover{background:var(--gold);color:var(--navy-dd)}
+.corner-ct small{display:block;font-family:"Noto Sans JP";font-size:10px;letter-spacing:.1em;font-weight:500;margin-top:2px;text-align:right}
+.hd .in{padding-right:170px}
+.gnav .btn-ct{display:none}
+.menu-fab{display:none}
+.sign{display:inline-flex;flex-direction:column;align-items:center;margin:0 auto 56px}
+.sign .board{border:2px solid var(--navy-dd);background:#fff;padding:14px 38px 10px;font-family:Cinzel,serif;font-weight:700;font-size:clamp(32px,4vw,52px);letter-spacing:.1em;color:var(--navy-dd);line-height:1.1;transform:rotate(-1.2deg);box-shadow:4px 4px 0 var(--gold)}
+.sign .post{width:22px;height:34px;border:2px solid var(--navy-dd);border-top:0;background:#fff}
+.sign .j{font-size:13px;font-weight:700;margin-top:10px;color:var(--navy)}
+.center{text-align:center}
+.wave{display:block;width:100%;height:60px}
+.events{background:#fdf6dc}
+.ev{border:0;border-radius:18px;overflow:hidden;cursor:pointer;text-align:left;font:inherit;color:inherit;padding:0}
+.ev .th{border-radius:18px 18px 0 0}
+.pill{display:inline-flex;align-items:center;justify-content:center;min-width:300px;padding:20px 40px;border:2px solid var(--navy);border-radius:999px;color:var(--navy);font-family:Cinzel,serif;font-weight:700;letter-spacing:.14em;font-size:15px;background:transparent;transition:.3s;margin-top:50px}
+.pill:hover{background:var(--navy);color:#fff}
+.modal{position:fixed;inset:0;z-index:100;background:rgba(8,20,54,.6);display:none;align-items:center;justify-content:center;padding:20px}
+.modal.open{display:flex}
+.modal .box{background:#fdf6dc;border-radius:22px;max-width:720px;width:100%;max-height:88vh;overflow:auto;padding:34px 36px 40px;position:relative}
+.modal .x{position:absolute;top:14px;right:18px;font-size:34px;border:0;background:none;cursor:pointer;color:var(--navy-dd);line-height:1}
+.modal .th{border-radius:14px;aspect-ratio:16/9;display:flex;align-items:center;justify-content:center;color:#fff;position:relative;overflow:hidden}
+.modal .th .big{font-family:Cinzel,serif;font-size:30px;letter-spacing:.08em;text-align:center}
+.modal h3{font-size:24px;color:var(--navy-dd);margin:26px 0 14px;line-height:1.5}
+.modal p{font-size:15px;color:#444;line-height:2.1}
+.modal .meta{margin-top:18px;font-size:13px;color:var(--navy);font-weight:700}
+.co-card{background:#fdf6dc;border-radius:26px;padding:20px 44px}
+.co-card .co-tbl tr:first-child th,.co-card .co-tbl tr:first-child td{border-top:0}
+.co-card .co-tbl th,.co-card .co-tbl td{border-color:#ecdfae}
+.topics-list li a{display:grid;grid-template-columns:200px 1fr;gap:30px;align-items:center;padding:18px 0}
+@media (max-width:1080px){
+  .corner-ct{width:110px;height:110px;padding:30px 16px 0 0;font-size:12px;border-radius:0 0 0 110px}
+  .corner-ct small{display:none}
+  .hd .in{padding-right:120px}
+  .menu-btn{display:none}
+  .menu-fab{display:flex;position:fixed;left:20px;bottom:20px;width:84px;height:84px;border-radius:50%;background:#fff;border:2px solid var(--navy-dd);z-index:70;align-items:center;justify-content:center;font-family:Cinzel,serif;font-weight:700;font-size:15px;color:var(--navy-dd);box-shadow:0 6px 18px rgba(0,0,0,.15);cursor:pointer}
+  body.open .menu-fab{background:var(--gold)}
+  .pagetop{bottom:30px}
+}
+@media (max-width:760px){.hero-news .lb{display:none}.hero-news a{padding-left:118px}.co-card{padding:10px 22px}.pill{min-width:0;width:100%}}
+
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.fade{opacity:1;transform:none}}
 </style>
 </head>
@@ -343,6 +386,7 @@ section{padding:130px 0}
       <a class="lk" href="#events"><span>EVENTS</span>自社フェス</a>
       <a class="lk" href="#solution"><span>SOLUTION</span>ソリューション</a>
       <a class="lk" href="#project"><span>PROJECT</span>実績紹介</a>
+      <a class="lk" href="sustainable/"><span>SUSTAINABLE</span>サステナブル</a>
       <a class="lk" href="#news"><span>NEWS</span>新着情報</a>
       <a class="lk" href="#company"><span>COMPANY</span>会社案内</a>
       <a class="btn-ct" href="#contact">CONTACT</a>
@@ -351,6 +395,8 @@ section{padding:130px 0}
   </div>
 </header>
 
+<a class="corner-ct" href="#contact">CONTACT<small>お問い合わせ</small></a>
+<button class="menu-fab" id="menuFab" aria-label="メニュー">Menu</button>
 <main id="top">
 
 <!-- HERO -->
@@ -392,8 +438,8 @@ section{padding:130px 0}
     <div class="sh fade"><span class="e">TOPICS</span><span class="j">トピックス</span></div>
     <div class="tp-row" id="tpRow">
       <a class="tp" href="#news"><div class="th art-xmas"><span class="new">NEW</span><span class="big">CHRISTMAS<br>MARKET</span></div><h3>千葉クリスマスマーケット2026 を千葉市中央公園で開催中</h3></a>
-      <a class="tp" href="/oktoberfest"><div class="th art-okt"><span class="big">OKTOBER<br>FEST 2026</span></div><h3>オクトーバーフェスト2026 シリーズ 千葉・高輪・甲府・高崎で開催</h3></a>
-      <a class="tp" href="/taiwan"><div class="th art-tw"><span class="big">TAIWAN<br>YATAI</span></div><h3>超級台湾屋台祭2026 甲府・幕張・御徒町で開催</h3></a>
+      <a class="tp" href="oktoberfest/"><div class="th art-okt"><span class="big">OKTOBER<br>FEST 2026</span></div><h3>オクトーバーフェスト2026 シリーズ 千葉・高輪・甲府・高崎で開催</h3></a>
+      <a class="tp" href="taiwan/"><div class="th art-tw"><span class="big">TAIWAN<br>YATAI</span></div><h3>超級台湾屋台祭2026 甲府・幕張・御徒町で開催</h3></a>
       <a class="tp" href="#contact"><div class="th art-net"><span class="big" style="color:#0d1f52">FOR<br>VENDORS</span></div><h3>キッチンカー・屋台・物販の出店者さまを募集しています</h3></a>
       <a class="tp" href="#contact"><div class="th art-kotatsu"><span class="big">SPONSOR<br>SHIP</span></div><h3>来場者1〜2万人規模のフェスで、協賛・サンプリングのご相談を承ります</h3></a>
       <a class="tp" href="#efforts"><div class="th art-dx"><span class="big">EVENT<br>DX</span></div><h3>会場マップ・公式LINE・売上集計まで。イベントDXの取り組み</h3></a>
@@ -446,22 +492,25 @@ section{padding:130px 0}
   </div>
 </section>
 
+<svg class="wave" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true" style="background:var(--navy-d);margin-bottom:-1px"><path d="M0 40 C360 0 1080 80 1440 30 L1440 60 L0 60Z" fill="#fdf6dc"/></svg>
 <!-- EVENTS -->
 <section class="events" id="events">
   <div class="wrap">
-    <div class="sh fade"><span class="e">EVENTS</span><span class="j">自社フェス</span></div>
-    <p class="txt fade" style="margin-bottom:56px">わたしたちが主催・運営するフェスのラインナップです。ひとつのフェスを複数の都市へ展開し、街ごとに出店者や演出を組み替えています。</p>
+    <div class="center fade"><div class="sign"><span class="board">EVENTS</span><span class="post"></span><span class="j">自社フェス</span></div></div>
+    <p class="txt fade center" style="margin:0 auto 56px">わたしたちが主催・運営するフェスのラインナップです。ひとつのフェスを複数の都市へ展開し、街ごとに出店者や演出を組み替えています。</p>
     <div class="ev-grid">
-      <article class="ev fade"><div class="th art-okt"><span class="big">OKTOBERFEST<br>2026</span></div><div class="bd"><span class="cat">BEER × GERMAN FOOD</span><h3>オクトーバーフェスト</h3><p>本場ドイツの醸造所のビールと料理、民族音楽のステージ。ドイツ流の乾杯「プロースト！」で会場がひとつになるビール祭りです。</p><div class="meta">2026年：千葉／高輪ゲートウェイ／甲府／高崎　<a href="/oktoberfest">公式ページ →</a></div></div></article>
-      <article class="ev fade"><div class="th art-tw"><span class="big">TAIWAN<br>YATAI FES</span></div><div class="bd"><span class="cat">TAIWANESE STREET FOOD</span><h3>超級台湾屋台祭</h3><p>魯肉飯、ジーパイ、タピオカ。台湾の夜市の熱気をそのまま再現する屋台フェスです。</p><div class="meta">2026年：甲府／幕張／御徒町　<a href="/taiwan">公式ページ →</a></div></div></article>
-      <article class="ev fade"><div class="th art-kotatsu"><span class="big">KOTATSU<br>GOURMET FES</span></div><div class="bd"><span class="cat">WINTER × JAPANESE</span><h3>こたつdeグルメフェス</h3><p>海辺に並ぶこたつでグルメと音楽を楽しむ、冬のフェス。テレビ・新聞など多くのメディアに取り上げられました。</p><div class="meta">臨港パーク（2023）／象の鼻パーク（2024）ほか</div></div></article>
-      <article class="ev fade"><div class="th art-xmas"><span class="big">CHRISTMAS<br>MARKET</span></div><div class="bd"><span class="cat">SEASONAL MARKET</span><h3>千葉クリスマスマーケット</h3><p>クラフトビール、ケバブ、りんご飴。冬の公園に灯りと屋台が並ぶクリスマスマーケットです。</p><div class="meta">2026年12月11日〜25日　千葉市中央公園</div></div></article>
-      <article class="ev fade"><div class="th art-curry"><span class="big">CURRY<br>FESTIVAL</span></div><div class="bd"><span class="cat">CURRY & SPICE</span><h3>カレーフェスティバル</h3><p>有名カレーフェスの入賞店から個人店まで、こだわりのカレーが集まるフェス。町田・海老名・八王子・みなとみらいなどで開催してきました。</p><div class="meta">EBINA CURRY&amp;SPICE FESTIVAL 約17,000人</div></div></article>
-      <article class="ev fade"><div class="th art-wine"><span class="big">WORLD WINE<br>FESTIVAL</span></div><div class="bd"><span class="cat">WINE & SAKE</span><h3>角打ち日和／ワールドワインフェスティバル</h3><p>世界のワインと日本の角打ち文化を同時に楽しむ、大人のための飲み比べイベントです。</p><div class="meta">水戸で同時開催</div></div></article>
+      <article class="ev fade" tabindex="0" role="button"><div class="th art-okt"><span class="big">OKTOBERFEST<br>2026</span></div><div class="bd"><span class="cat">BEER × GERMAN FOOD</span><h3>オクトーバーフェスト</h3><p>本場ドイツの醸造所のビールと料理、民族音楽のステージ。ドイツ流の乾杯「プロースト！」で会場がひとつになるビール祭りです。</p><div class="meta">2026年：千葉／高輪ゲートウェイ／甲府／高崎　<a href="oktoberfest/">公式ページ →</a></div></div></article>
+      <article class="ev fade" tabindex="0" role="button"><div class="th art-tw"><span class="big">TAIWAN<br>YATAI FES</span></div><div class="bd"><span class="cat">TAIWANESE STREET FOOD</span><h3>超級台湾屋台祭</h3><p>魯肉飯、ジーパイ、タピオカ。台湾の夜市の熱気をそのまま再現する屋台フェスです。</p><div class="meta">2026年：甲府／幕張／御徒町　<a href="taiwan/">公式ページ →</a></div></div></article>
+      <article class="ev fade" tabindex="0" role="button"><div class="th art-kotatsu"><span class="big">KOTATSU<br>GOURMET FES</span></div><div class="bd"><span class="cat">WINTER × JAPANESE</span><h3>こたつdeグルメフェス</h3><p>海辺に並ぶこたつでグルメと音楽を楽しむ、冬のフェス。テレビ・新聞など多くのメディアに取り上げられました。</p><div class="meta">臨港パーク（2023）／象の鼻パーク（2024）ほか</div></div></article>
+      <article class="ev fade" tabindex="0" role="button"><div class="th art-xmas"><span class="big">CHRISTMAS<br>MARKET</span></div><div class="bd"><span class="cat">SEASONAL MARKET</span><h3>千葉クリスマスマーケット</h3><p>クラフトビール、ケバブ、りんご飴。冬の公園に灯りと屋台が並ぶクリスマスマーケットです。</p><div class="meta">2026年12月11日〜25日　千葉市中央公園</div></div></article>
+      <article class="ev fade" tabindex="0" role="button"><div class="th art-curry"><span class="big">CURRY<br>FESTIVAL</span></div><div class="bd"><span class="cat">CURRY & SPICE</span><h3>カレーフェスティバル</h3><p>有名カレーフェスの入賞店から個人店まで、こだわりのカレーが集まるフェス。町田・海老名・八王子・みなとみらいなどで開催してきました。</p><div class="meta">EBINA CURRY&amp;SPICE FESTIVAL 約17,000人</div></div></article>
+      <article class="ev fade" tabindex="0" role="button"><div class="th art-wine"><span class="big">WORLD WINE<br>FESTIVAL</span></div><div class="bd"><span class="cat">WINE & SAKE</span><h3>角打ち日和／ワールドワインフェスティバル</h3><p>世界のワインと日本の角打ち文化を同時に楽しむ、大人のための飲み比べイベントです。</p><div class="meta">水戸で同時開催</div></div></article>
     </div>
+    <div class="center"><a class="pill" href="#project">View More</a></div>
   </div>
 </section>
 
+<svg class="wave" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true" style="background:var(--bg);margin-top:-1px"><path d="M0 0 L1440 0 L1440 20 C1080 70 360 0 0 40Z" fill="#fdf6dc"/></svg>
 <!-- SOLUTION -->
 <section class="solution" id="solution">
   <div class="wrap">
@@ -504,6 +553,7 @@ section{padding:130px 0}
       <div class="ef fade"><div class="th art-okt">OFFICIAL<br>LINE</div><div class="bd"><span class="s">来場者とつながり続ける</span><h3>イベント公式LINE</h3><p>くじ、クーポン、ビール診断、会場地図を公式LINEに集約。来場者の満足度を高め、次回の集客につなげます。</p></div></div>
       <div class="ef fade"><div class="th art-net" style="color:#0d1f52">SALES<br>GUARD</div><div class="bd"><span class="s">出店者精算の負担を減らす</span><h3>フェス売上ガード</h3><p>出店者の売上集計と精算を仕組み化。キャッシュレス決済とも連携し、運営側と出店者双方の手間を減らします。</p></div></div>
       <div class="ef fade"><div class="th art-wine">AI &amp; DX</div><div class="bd"><span class="s">イベント会社の業務を変える</span><h3>イベント主催者向けAI導入</h3><p>出店者募集・書類回収・告知物の制作など、イベント運営の定型業務をAIで自動化するご支援を行っています。</p></div></div>
+      <a class="ef fade" href="sustainable/" style="grid-column:1/-1"><div class="th" style="background:linear-gradient(160deg,#2f7d4f,#11402a)">SUSTAINABLE<br>FES</div><div class="bd"><span class="s">環境に配慮したフェスづくり</span><h3>サステナブル・フェス ガイドライン</h3><p>会場選び、設営、出店者の調達、移動、フード、ごみ処理まで。フェスの各工程で環境への負荷を減らすための、Pavilitasの行動指針です。　→ 詳しく見る</p></div></a>
     </div>
   </div>
 </section>
@@ -561,10 +611,10 @@ section{padding:130px 0}
       <li data-c="corp"><a href="#top"><span class="d">2026.12.14</span><span class="t">コーポレート</span><span class="ti">コーポレートサイトを公開しました</span></a></li>
       <li data-c="recruit"><a href="#contact"><span class="d">2026.12.14</span><span class="t">募集</span><span class="ti">2027年に開催するフェスの出店者さま・協賛企業さまを募集しています</span></a></li>
       <li data-c="event"><a href="#events"><span class="d">2026.12.11</span><span class="t">イベント情報</span><span class="ti">千葉クリスマスマーケット2026 を千葉市中央公園で開催（〜12/25）</span></a></li>
-      <li data-c="event"><a href="/oktoberfest"><span class="d">2026.10.23</span><span class="t">イベント情報</span><span class="ti">オクトーバーフェスト高崎2026 をGメッセ群馬で開催（〜11/3）</span></a></li>
-      <li data-c="event"><a href="/taiwan"><span class="d">2026.09.19</span><span class="t">イベント情報</span><span class="ti">超級台湾屋台祭2026 御徒町 を開催（〜9/23）</span></a></li>
-      <li data-c="event"><a href="/oktoberfest"><span class="d">2026.09.04</span><span class="t">イベント情報</span><span class="ti">オクトーバーフェスト甲府2026 をよっちゃばれ広場で開催（〜9/13）</span></a></li>
-      <li data-c="event"><a href="/oktoberfest"><span class="d">2026.08.07</span><span class="t">イベント情報</span><span class="ti">オクトーバーフェスト TAKANAWA GATEWAY CITY 2026 を開催（〜8/23）</span></a></li>
+      <li data-c="event"><a href="oktoberfest/"><span class="d">2026.10.23</span><span class="t">イベント情報</span><span class="ti">オクトーバーフェスト高崎2026 をGメッセ群馬で開催（〜11/3）</span></a></li>
+      <li data-c="event"><a href="taiwan/"><span class="d">2026.09.19</span><span class="t">イベント情報</span><span class="ti">超級台湾屋台祭2026 御徒町 を開催（〜9/23）</span></a></li>
+      <li data-c="event"><a href="oktoberfest/"><span class="d">2026.09.04</span><span class="t">イベント情報</span><span class="ti">オクトーバーフェスト甲府2026 をよっちゃばれ広場で開催（〜9/13）</span></a></li>
+      <li data-c="event"><a href="oktoberfest/"><span class="d">2026.08.07</span><span class="t">イベント情報</span><span class="ti">オクトーバーフェスト TAKANAWA GATEWAY CITY 2026 を開催（〜8/23）</span></a></li>
     </ul>
   </div>
 </section>
@@ -603,12 +653,12 @@ section{padding:130px 0}
     <div class="sh fade"><span class="e">COMPANY</span><span class="j">会社案内</span></div>
     <div class="co-grid">
       <div class="co-logo fade"><img src="assets/logo-v.png" alt="PAVILITAS"></div>
-      <table class="co-tbl fade">
+      <div class="co-card fade"><table class="co-tbl">
         <tr><th>名称</th><td>Pavilitas</td></tr>
         <tr><th>所在地</th><td>〒221-0052<br>神奈川県横浜市神奈川区栄町2-1</td></tr>
         <tr><th>事業内容</th><td>グルメフェス・マーケット・食催事の企画・制作・運営<br>イベント什器・ステージ車両のレンタル、設営<br>キッチンカー・物販・屋台事業者の手配、出店管理、リーシング<br>アーティスト・パフォーマーの手配、イベント事務局<br>協賛・スポンサーの企画営業<br>SNS運用、プレスリリース制作、Web・SNSメディアの運営<br>イベント主催者向けAI導入・DX支援<br>キッチンカーの製造・プロデュース、オリジナル食品の企画・開発</td></tr>
         <tr><th>お問い合わせ</th><td><a href="mailto:info@pavilitas.co.jp" style="color:var(--navy);border-bottom:1px solid">info@pavilitas.co.jp</a></td></tr>
-      </table>
+      </table></div>
     </div>
   </div>
 </section>
@@ -652,14 +702,15 @@ section{padding:130px 0}
         <p class="addr">〒221-0052 神奈川県横浜市神奈川区栄町2-1<br>MAIL <a href="mailto:info@pavilitas.co.jp">info@pavilitas.co.jp</a></p>
       </div>
       <div class="ft-nav">
-        <div><h5>BUSINESS</h5><ul><li><a href="#business">事業紹介</a></li><li><a href="#service">サービス</a></li><li><a href="#solution">ソリューション</a></li><li><a href="#efforts">私たちの取り組み</a></li></ul></div>
-        <div><h5>EVENTS</h5><ul><li><a href="/oktoberfest">オクトーバーフェスト</a></li><li><a href="/taiwan">超級台湾屋台祭</a></li><li><a href="#events">自社フェス一覧</a></li><li><a href="#project">実績紹介</a></li></ul></div>
+        <div><h5>BUSINESS</h5><ul><li><a href="#business">事業紹介</a></li><li><a href="#service">サービス</a></li><li><a href="#solution">ソリューション</a></li><li><a href="#efforts">私たちの取り組み</a></li><li><a href="sustainable/">サステナブル・フェス</a></li></ul></div>
+        <div><h5>EVENTS</h5><ul><li><a href="oktoberfest/">オクトーバーフェスト</a></li><li><a href="taiwan/">超級台湾屋台祭</a></li><li><a href="#events">自社フェス一覧</a></li><li><a href="#project">実績紹介</a></li></ul></div>
         <div><h5>COMPANY</h5><ul><li><a href="#dna">Pavilitasの想い</a></li><li><a href="#company">会社案内</a></li><li><a href="#news">新着情報</a></li><li><a href="#contact">お問い合わせ</a></li></ul></div>
       </div>
     </div>
     <div class="copy"><span>© PAVILITAS. ALL RIGHTS RESERVED.</span><span>EVENT PRODUCE COMPANY</span></div>
   </div>
 </footer>
+<div class="modal" id="modal" role="dialog" aria-modal="true"><div class="box"><button class="x" id="mx" aria-label="閉じる">×</button><div id="mbody"></div></div></div>
 <a class="pagetop" id="pagetop" href="#top" aria-label="ページトップへ">↑</a>
 
 <script>
@@ -684,6 +735,17 @@ document.querySelectorAll('.fade').forEach(el=>io.observe(el));
 document.querySelectorAll('#ncat button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#ncat button').forEach(x=>x.classList.remove('on'));b.classList.add('on');document.querySelectorAll('#nlist li').forEach(li=>li.style.display=(b.dataset.c==='all'||li.dataset.c===b.dataset.c)?'':'none')});
 // CTA presets inquiry kind
 document.querySelectorAll('.cta a').forEach(a=>a.addEventListener('click',()=>{const s=document.getElementById('f-kind');s.value=a.dataset.kind}));
+// menu fab
+document.getElementById('menuFab').onclick=()=>document.body.classList.toggle('open');
+// event modal
+const md=document.getElementById('modal'),mb=document.getElementById('mbody');
+document.querySelectorAll('.ev').forEach(ev=>{const open=()=>{const th=ev.querySelector('.th').cloneNode(true);mb.innerHTML='';mb.appendChild(th);
+const h=document.createElement('h3');h.textContent=ev.querySelector('h3').textContent;mb.appendChild(h);
+const p=document.createElement('p');p.textContent=ev.querySelector('.bd p').textContent;mb.appendChild(p);
+const m=document.createElement('div');m.className='meta';m.innerHTML=ev.querySelector('.meta').innerHTML;mb.appendChild(m);md.classList.add('open')};
+ev.addEventListener('click',e=>{if(e.target.closest('a'))return;open()});ev.addEventListener('keydown',e=>{if(e.key==='Enter')open()})});
+document.getElementById('mx').onclick=()=>md.classList.remove('open');md.onclick=e=>{if(e.target===md)md.classList.remove('open')};
+addEventListener('keydown',e=>{if(e.key==='Escape')md.classList.remove('open')});
 // contact form -> mail
 document.getElementById('contactForm').addEventListener('submit',e=>{e.preventDefault();const f=e.target;const v=n=>(f.elements[n]&&f.elements[n].value||'').trim();
 const body=`お問い合わせ種別：${v('kind')}\n会社名・団体名：${v('company')}\nお名前：${v('name')}\nメールアドレス：${v('email')}\n電話番号：${v('tel')}\n\n${v('message')}`;
