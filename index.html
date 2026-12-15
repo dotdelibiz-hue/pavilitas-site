@@ -457,6 +457,25 @@ section{padding:64px 0}
   .pj-list{gap:10px}
   .cta a{padding:30px 6vw}
 }
+/* ===== media marquee in first view ===== */
+.mq{position:absolute;left:0;right:0;bottom:0;z-index:3;display:flex;background:rgba(8,20,54,.82);backdrop-filter:blur(6px);border-top:1px solid rgba(227,181,48,.35);height:76px}
+.mq-lb{flex:none;display:flex;flex-direction:column;justify-content:center;padding:0 22px 0 28px;font-family:Cinzel,serif;font-weight:700;letter-spacing:.2em;font-size:14px;color:var(--gold);border-right:1px solid rgba(255,255,255,.14);line-height:1.3}
+.mq-lb small{font-family:"Noto Sans JP",sans-serif;font-size:10px;font-weight:500;letter-spacing:.1em;color:rgba(255,255,255,.75)}
+.mq-rows{flex:1;min-width:0;display:flex;flex-direction:column;justify-content:center;gap:4px;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent);mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent)}
+.mq-row{overflow:hidden;white-space:nowrap}
+.mq-t{display:inline-flex;align-items:center;animation:mq 90s linear infinite;will-change:transform}
+.mq-row.rev .mq-t{animation-direction:reverse;animation-duration:110s}
+.mq:hover .mq-t{animation-play-state:paused}
+.mq-t a,.mq-t .mq-i{color:#fff;font-size:13px;font-weight:500;padding:3px 16px;position:relative;line-height:1.6}
+.mq-t a::after,.mq-t .mq-i::after{content:"";position:absolute;right:0;top:50%;width:3px;height:3px;border-radius:50%;background:rgba(227,181,48,.7);transform:translate(50%,-50%)}
+.mq-t a:hover{color:var(--gold-l);text-decoration:underline;text-underline-offset:4px}
+.mq-c{font-family:Cinzel,serif;font-size:10px;letter-spacing:.2em;color:var(--navy-dd);background:var(--gold);padding:1px 9px;border-radius:20px;margin:0 6px 0 18px}
+@keyframes mq{to{transform:translateX(-50%)}}
+.hero-news{bottom:76px}
+.scroll{bottom:76px}
+.hero .copy{top:calc(50% - 38px)}
+@media (max-width:760px){.mq{height:66px}.mq-lb{padding:0 12px 0 14px;font-size:11px}.mq-lb small{font-size:9px}.mq-t a,.mq-t .mq-i{font-size:12px;padding:2px 12px}.hero-news,.scroll{bottom:66px}}
+@media (prefers-reduced-motion:reduce){.mq-row{overflow-x:auto}}
 /* ===== photo slots ===== */
 .th.has-ph{background-size:cover!important;background-position:center!important}
 .th.has-ph::before,.th.has-ph::after{display:none!important}
@@ -539,6 +558,13 @@ section{padding:64px 0}
     <h2>街に、<br><span style="white-space:nowrap">祝祭の<em>パビリオン</em>を。</span></h2>
     <p class="lead">リアルイベント、Webメディア、広告・プロモーション、デジタル。<br>Pavilitasは、人が集う「場」を起点に、ブランドと街のコミュニケーションをまるごと設計します。</p>
     <div class="cheers" aria-hidden="true"><ul><li>Event</li><li>Media</li><li>Advertising</li><li>Digital</li><li>Creative</li><li>Event</li></ul></div>
+  </div>
+  <div class="mq" aria-label="取材メディア">
+    <div class="mq-lb">MEDIA<small>取材メディア</small></div>
+    <div class="mq-rows">
+      <div class="mq-row"><div class="mq-t"><span class="mq-c">TV</span><a href="https://www.ntv.co.jp/zip/" target="_blank" rel="noopener">日本テレビ「ZIP!」</a><a href="https://www.ntv.co.jp/zero/" target="_blank" rel="noopener">日本テレビ「news zero」</a><a href="https://www.ntv.co.jp/hirunan/" target="_blank" rel="noopener">日本テレビ「ヒルナンデス！」</a><a href="https://www.ntv.co.jp/shuichi/" target="_blank" rel="noopener">日本テレビ「シューイチ」</a><a href="https://www.fujitv.co.jp/meza/" target="_blank" rel="noopener">フジテレビ「めざましテレビ」</a><a href="https://www.fujitv.co.jp/" target="_blank" rel="noopener">フジテレビ「めざまし8」</a><a href="https://www.fujitv.co.jp/livenews_it/" target="_blank" rel="noopener">フジテレビ「Live News イット！」</a><a href="https://www.fujitv.co.jp/" target="_blank" rel="noopener">フジテレビ「かまいまち」</a><a href="https://www.tbs.co.jp/brunch/" target="_blank" rel="noopener">TBS「王様のブランチ」</a><a href="https://www.tbs.co.jp/n-st/" target="_blank" rel="noopener">TBS「Nスタ」</a><a href="https://www.tbs.co.jp/monitoring/" target="_blank" rel="noopener">TBS「モニタリング」</a><a href="https://www.ytv.co.jp/miyaneya/" target="_blank" rel="noopener">読売テレビ「情報ライブ ミヤネ屋」</a><a href="https://www.tv-tokyo.co.jp/ietsuite/" target="_blank" rel="noopener">テレビ東京「家、ついて行ってイイですか？」</a><a href="https://www.nhk.or.jp/" target="_blank" rel="noopener">NHK「所さん！事件ですよ」</a><a href="https://www.nhk.or.jp/utsunomiya/" target="_blank" rel="noopener">NHK宇都宮放送局</a><a href="https://www.tv-sdt.co.jp/" target="_blank" rel="noopener">静岡第一テレビ「every.しずおか」</a><span class="mq-c">RADIO</span><a href="https://www.fmfuji.jp/" target="_blank" rel="noopener">FM FUJI「ACTUS」</a><a href="https://www.bayfm.co.jp/" target="_blank" rel="noopener">BAYFM「リゾートウェザー」</a><span class="mq-i">茅ヶ崎FM</span></div></div>
+      <div class="mq-row rev"><div class="mq-t"><span class="mq-c">PRESS</span><a href="https://mainichi.jp/" target="_blank" rel="noopener">毎日新聞</a><a href="https://www.kanaloco.jp/" target="_blank" rel="noopener">神奈川新聞／カナロコ</a><a href="https://www.jomo-news.co.jp/" target="_blank" rel="noopener">上毛新聞「ぱれっと」</a><a href="https://www.nikkansports.com/" target="_blank" rel="noopener">日刊スポーツ</a><a href="https://www.townnews.co.jp/" target="_blank" rel="noopener">タウンニュース</a><span class="mq-i">よみうりタウンニュース</span><span class="mq-i">シティライフ</span><a href="https://www.tama-monorail.co.jp/" target="_blank" rel="noopener">たまモノ</a><a href="https://minatomirai21.com/" target="_blank" rel="noopener">みなとみらい21公式サイト</a><a href="https://goguynet.jp/" target="_blank" rel="noopener">号外NET</a><span class="mq-c">WEB</span><a href="https://motto-taiwan.com/" target="_blank" rel="noopener">もっと台湾</a><a href="https://tachikawa.keizai.biz/" target="_blank" rel="noopener">立川経済新聞</a><a href="https://kofu.keizai.biz/" target="_blank" rel="noopener">甲府経済新聞</a><a href="https://chiba.keizai.biz/" target="_blank" rel="noopener">千葉経済新聞</a><a href="https://chiba.mypl.net/" target="_blank" rel="noopener">まいぷれ千葉市</a><a href="https://iine-tachikawa.net/" target="_blank" rel="noopener">いいね！立川</a><span class="mq-i">MONOLAB</span><a href="https://www.timeout.jp/tokyo/ja" target="_blank" rel="noopener">タイムアウト東京</a><a href="https://www.walkerplus.com/" target="_blank" rel="noopener">ウォーカープラス</a><a href="https://www.enjoytokyo.jp/" target="_blank" rel="noopener">レッツエンジョイ東京</a><a href="https://chibatopi.jp/" target="_blank" rel="noopener">ちばとぴ！</a><span class="mq-i">Lien Web</span><a href="https://ikebukuro.keizai.biz/" target="_blank" rel="noopener">池袋経済新聞</a><a href="https://www.fashion-press.net/" target="_blank" rel="noopener">Fashion Press</a><span class="mq-i">Cinderella Fit</span><a href="https://www.iwafu.com/" target="_blank" rel="noopener">iwafu</a><span class="mq-i">Atlas Log</span></div></div>
+    </div>
   </div>
   <p class="scroll">SCROLL</p>
   <div class="hero-news">
@@ -833,6 +859,8 @@ section{padding:64px 0}
 (function(){const PHOTOS=[];if(!PHOTOS.length)return;const ov='linear-gradient(180deg,rgba(8,20,54,.05),rgba(8,20,54,.6)),';
 document.querySelectorAll('.th').forEach(t=>{const k=t.dataset.ph||(([...t.classList].find(c=>c.indexOf('art-')===0)||'').slice(4));if(PHOTOS.includes(k)){t.style.backgroundImage=ov+'url(assets/photos/'+k+'.jpg)';t.classList.add('has-ph')}});
 if(PHOTOS.includes('hero')){const h=document.querySelector('.hero');h.style.backgroundImage='linear-gradient(90deg,rgba(8,20,54,.88),rgba(13,31,82,.55)),url(assets/photos/hero.jpg)';h.classList.add('has-ph')}})();
+// media marquee: duplicate track for seamless loop
+document.querySelectorAll('.mq-t').forEach(t=>{t.innerHTML+=t.innerHTML;});
 // emblem petals (8 scallops like the logo)
 (function(){const g=document.getElementById('petals');const ns='http://www.w3.org/2000/svg';
 for(let i=0;i<8;i++){const a=i*Math.PI/4;const c=document.createElementNS(ns,'circle');c.setAttribute('cx',100+82*Math.cos(a));c.setAttribute('cy',100+82*Math.sin(a));c.setAttribute('r',30);g.appendChild(c);}
