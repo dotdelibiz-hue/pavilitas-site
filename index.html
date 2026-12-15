@@ -954,7 +954,7 @@ section{padding:64px 0}
 
 <script>
 // photo slots: add file names (without .jpg) placed in assets/photos/ to switch artwork to real photos
-(function(){const PHOTOS=[];if(!PHOTOS.length)return;const ov='linear-gradient(180deg,rgba(8,20,54,.05),rgba(8,20,54,.6)),';
+(function(){const PHOTOS=["kotatsu"];if(!PHOTOS.length)return;const ov='linear-gradient(180deg,rgba(8,20,54,.05),rgba(8,20,54,.6)),';
 document.querySelectorAll('.th').forEach(t=>{const k=t.dataset.ph||(([...t.classList].find(c=>c.indexOf('art-')===0)||'').slice(4));if(PHOTOS.includes(k)){t.style.backgroundImage=ov+'url(assets/photos/'+k+'.jpg)';t.classList.add('has-ph')}});
 if(PHOTOS.includes('hero')){const h=document.querySelector('.hero');h.style.backgroundImage='linear-gradient(90deg,rgba(8,20,54,.88),rgba(13,31,82,.55)),url(assets/photos/hero.jpg)';h.classList.add('has-ph')}})();
 // media marquee: duplicate track for seamless loop
