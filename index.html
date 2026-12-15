@@ -575,6 +575,10 @@ section{padding:64px 0}
 /* mobile hero tune 2 */
 @media (max-width:760px){.hero{height:calc(94vh - 80px);height:calc(94svh - 80px);min-height:620px}.hero .copy{top:calc(50% - 84px)}.hero h2.h-en{font-size:43px;line-height:1.18}.hero .h-jp{font-size:16.5px;margin-top:22px}.hero .lead{font-size:15px;line-height:1.9;margin-top:22px}}
 /* ===== photo slots ===== */
+.ev .th.has-art .big,.modal .th.has-art .big{display:none}
+.ef .th.has-art{font-size:0}
+.tp .th.has-art .big,.pf .th.has-art .big{text-shadow:0 2px 10px rgba(8,20,54,.55);color:#fff!important}
+
 .th.has-ph{background-size:cover!important;background-position:center!important}
 .th.has-ph::before,.th.has-ph::after{display:none!important}
 .hero.has-ph{background-size:cover;background-position:center}
@@ -678,12 +682,12 @@ section{padding:64px 0}
   <div class="wrap">
     <div class="sh fade"><span class="e">TOPICS</span><span class="j">トピックス</span></div>
     <div class="tp-row" id="tpRow">
-      <a class="tp" href="#news"><div class="th art-xmas"><span class="new">NEW</span><span class="big">CHRISTMAS<br>MARKET</span></div><h3>千葉クリスマスマーケット2026 を千葉市中央公園で開催中</h3></a>
-      <a class="tp" href="oktoberfest/"><div class="th art-okt"><span class="big">OKTOBER<br>FEST 2026</span></div><h3>オクトーバーフェスト2026 シリーズ 千葉・高輪・甲府・高崎で開催</h3></a>
-      <a class="tp" href="taiwan/"><div class="th art-tw"><span class="big">TAIWAN<br>YATAI</span></div><h3>超級台湾屋台祭2026 甲府・幕張・御徒町で開催</h3></a>
-      <a class="tp" href="#service"><div class="th art-net"><span class="big" style="color:#0d1f52">WEB<br>MEDIA</span></div><h3>台湾カルチャーとクリスマスマーケットのWebメディアを展開しています</h3></a>
-      <a class="tp" href="#contact"><div class="th art-kotatsu"><span class="big">SPONSOR<br>SHIP</span></div><h3>来場者1〜2万人規模のイベントで、協賛・サンプリング・広告のご相談を承ります</h3></a>
-      <a class="tp" href="#efforts"><div class="th art-dx"><span class="big">EVENT<br>DX</span></div><h3>会場マップ・公式LINE・売上集計まで。イベントDXの取り組み</h3></a>
+      <a class="tp" href="#news"><div class="th art-xmas" data-ph="xmas"><span class="new">NEW</span><span class="big">CHRISTMAS<br>MARKET</span></div><h3>千葉クリスマスマーケット2026 を千葉市中央公園で開催中</h3></a>
+      <a class="tp" href="oktoberfest/"><div class="th art-okt" data-ph="okt"><span class="big">OKTOBER<br>FEST 2026</span></div><h3>オクトーバーフェスト2026 シリーズ 千葉・高輪・甲府・高崎で開催</h3></a>
+      <a class="tp" href="taiwan/"><div class="th art-tw" data-ph="tw"><span class="big">TAIWAN<br>YATAI</span></div><h3>超級台湾屋台祭2026 甲府・幕張・御徒町で開催</h3></a>
+      <a class="tp" href="#service"><div class="th art-net" data-ph="net"><span class="big" style="color:#0d1f52">WEB<br>MEDIA</span></div><h3>台湾カルチャーとクリスマスマーケットのWebメディアを展開しています</h3></a>
+      <a class="tp" href="#contact"><div class="th art-kotatsu" data-ph="sponsor"><span class="big">SPONSOR<br>SHIP</span></div><h3>来場者1〜2万人規模のイベントで、協賛・サンプリング・広告のご相談を承ります</h3></a>
+      <a class="tp" href="#efforts"><div class="th art-dx" data-ph="dx"><span class="big">EVENT<br>DX</span></div><h3>会場マップ・公式LINE・売上集計まで。イベントDXの取り組み</h3></a>
     </div>
     <div class="ctrl">
       <div class="arw"><button type="button" data-dir="-1" aria-label="前へ">←</button><button type="button" data-dir="1" aria-label="次へ">→</button></div>
@@ -740,12 +744,12 @@ section{padding:64px 0}
     <div class="center fade"><div class="sign"><span class="board">BRANDS</span><span class="post"></span><span class="j">自社ブランド</span></div></div>
     <p class="txt fade center" style="margin:0 auto 34px">わたしたちが企画・主催するイベントブランドのラインナップです。ひとつのブランドを複数の都市とWebメディアへ展開し、街ごとに演出を組み替えています。</p>
     <div class="ev-grid">
-      <article class="ev fade" tabindex="0" role="button"><div class="th art-okt"><span class="big">OKTOBERFEST<br>2026</span></div><div class="bd"><span class="cat">BEER × GERMAN FOOD</span><h3>オクトーバーフェスト</h3><p>本場ドイツの醸造所のビールと料理、民族音楽のステージ。ドイツ流の乾杯「プロースト！」で会場がひとつになるビール祭りです。</p><div class="meta">2026年：千葉／高輪ゲートウェイ／甲府／高崎　<a href="oktoberfest/">公式ページ →</a></div></div></article>
-      <article class="ev fade" tabindex="0" role="button"><div class="th art-tw"><span class="big">TAIWAN<br>YATAI FES</span></div><div class="bd"><span class="cat">TAIWANESE STREET FOOD</span><h3>超級台湾屋台祭</h3><p>魯肉飯、ジーパイ、タピオカ。台湾の夜市の熱気をそのまま再現する屋台フェスです。</p><div class="meta">2026年：甲府／幕張／御徒町　<a href="taiwan/">公式ページ →</a></div></div></article>
-      <article class="ev fade" tabindex="0" role="button"><div class="th art-kotatsu"><span class="big">KOTATSU<br>GOURMET FES</span></div><div class="bd"><span class="cat">WINTER × JAPANESE</span><h3>こたつdeグルメフェス</h3><p>海辺に並ぶこたつでグルメと音楽を楽しむ、冬のフェス。テレビ・新聞など多くのメディアに取り上げられました。</p><div class="meta">臨港パーク（2023）／象の鼻パーク（2024）ほか</div></div></article>
-      <article class="ev fade" tabindex="0" role="button"><div class="th art-xmas"><span class="big">CHRISTMAS<br>MARKET</span></div><div class="bd"><span class="cat">SEASONAL MARKET</span><h3>千葉クリスマスマーケット</h3><p>クラフトビール、ケバブ、りんご飴。冬の公園に灯りと屋台が並ぶクリスマスマーケットです。</p><div class="meta">2026年12月11日〜25日　千葉市中央公園</div></div></article>
-      <article class="ev fade" tabindex="0" role="button"><div class="th art-curry"><span class="big">CURRY<br>FESTIVAL</span></div><div class="bd"><span class="cat">CURRY & SPICE</span><h3>カレーフェスティバル</h3><p>有名カレーフェスの入賞店から個人店まで、こだわりのカレーが集まるフェス。町田・海老名・八王子・みなとみらいなどで開催してきました。</p><div class="meta">EBINA CURRY&amp;SPICE FESTIVAL 約17,000人</div></div></article>
-      <article class="ev fade" tabindex="0" role="button"><div class="th art-wine"><span class="big">WORLD WINE<br>FESTIVAL</span></div><div class="bd"><span class="cat">WINE & SAKE</span><h3>角打ち日和／ワールドワインフェスティバル</h3><p>世界のワインと日本の角打ち文化を同時に楽しむ、大人のための飲み比べイベントです。</p><div class="meta">水戸で同時開催</div></div></article>
+      <article class="ev fade" tabindex="0" role="button"><div class="th art-okt" data-ph="okt"><span class="big">OKTOBERFEST<br>2026</span></div><div class="bd"><span class="cat">BEER × GERMAN FOOD</span><h3>オクトーバーフェスト</h3><p>本場ドイツの醸造所のビールと料理、民族音楽のステージ。ドイツ流の乾杯「プロースト！」で会場がひとつになるビール祭りです。</p><div class="meta">2026年：千葉／高輪ゲートウェイ／甲府／高崎　<a href="oktoberfest/">公式ページ →</a></div></div></article>
+      <article class="ev fade" tabindex="0" role="button"><div class="th art-tw" data-ph="tw"><span class="big">TAIWAN<br>YATAI FES</span></div><div class="bd"><span class="cat">TAIWANESE STREET FOOD</span><h3>超級台湾屋台祭</h3><p>魯肉飯、ジーパイ、タピオカ。台湾の夜市の熱気をそのまま再現する屋台フェスです。</p><div class="meta">2026年：甲府／幕張／御徒町　<a href="taiwan/">公式ページ →</a></div></div></article>
+      <article class="ev fade" tabindex="0" role="button"><div class="th art-kotatsu" data-ph="kotatsu"><span class="big">KOTATSU<br>GOURMET FES</span></div><div class="bd"><span class="cat">WINTER × JAPANESE</span><h3>こたつdeグルメフェス</h3><p>海辺に並ぶこたつでグルメと音楽を楽しむ、冬のフェス。テレビ・新聞など多くのメディアに取り上げられました。</p><div class="meta">臨港パーク（2023）／象の鼻パーク（2024）ほか</div></div></article>
+      <article class="ev fade" tabindex="0" role="button"><div class="th art-xmas" data-ph="xmas"><span class="big">CHRISTMAS<br>MARKET</span></div><div class="bd"><span class="cat">SEASONAL MARKET</span><h3>千葉クリスマスマーケット</h3><p>クラフトビール、ケバブ、りんご飴。冬の公園に灯りと屋台が並ぶクリスマスマーケットです。</p><div class="meta">2026年12月11日〜25日　千葉市中央公園</div></div></article>
+      <article class="ev fade" tabindex="0" role="button"><div class="th art-curry" data-ph="curry"><span class="big">CURRY<br>FESTIVAL</span></div><div class="bd"><span class="cat">CURRY & SPICE</span><h3>カレーフェスティバル</h3><p>有名カレーフェスの入賞店から個人店まで、こだわりのカレーが集まるフェス。町田・海老名・八王子・みなとみらいなどで開催してきました。</p><div class="meta">EBINA CURRY&amp;SPICE FESTIVAL 約17,000人</div></div></article>
+      <article class="ev fade" tabindex="0" role="button"><div class="th art-wine" data-ph="wine"><span class="big">WORLD WINE<br>FESTIVAL</span></div><div class="bd"><span class="cat">WINE & SAKE</span><h3>角打ち日和／ワールドワインフェスティバル</h3><p>世界のワインと日本の角打ち文化を同時に楽しむ、大人のための飲み比べイベントです。</p><div class="meta">水戸で同時開催</div></div></article>
     </div>
     <div class="center"><a class="pill" href="#project">View More</a></div>
   </div>
@@ -790,11 +794,11 @@ section{padding:64px 0}
     <div class="sh fade"><span class="e">EFFORTS</span><span class="j">私たちの取り組み</span></div>
     <p class="txt fade" style="margin-bottom:34px">イベントの価値をさらに高めるため、自社のイベントで使いながら磨いたデジタルの仕組みを、ほかの主催者さまにも提供しています。</p>
     <div class="ef-grid">
-      <div class="ef fade"><div class="th art-dx">MEGURI<br>MAP</div><div class="bd"><span class="s">来場者の回遊を生む</span><h3>めぐりマップ</h3><p>4か国語に対応したフェス会場のデジタル地図。出店者や見どころを探しやすくし、会場内の回遊を生みます。</p></div></div>
-      <div class="ef fade"><div class="th art-okt">OFFICIAL<br>LINE</div><div class="bd"><span class="s">来場者とつながり続ける</span><h3>イベント公式LINE</h3><p>くじ、クーポン、ビール診断、会場地図を公式LINEに集約。来場者の満足度を高め、次回の集客につなげます。</p></div></div>
-      <div class="ef fade"><div class="th art-net" style="color:#0d1f52">SALES<br>GUARD</div><div class="bd"><span class="s">出店者精算の負担を減らす</span><h3>フェス売上ガード</h3><p>出店者の売上集計と精算を仕組み化。キャッシュレス決済とも連携し、運営側と出店者双方の手間を減らします。</p></div></div>
-      <div class="ef fade"><div class="th art-wine">AI &amp; DX</div><div class="bd"><span class="s">イベント会社の業務を変える</span><h3>イベント主催者向けAI導入</h3><p>出店者募集・書類回収・告知物の制作など、イベント運営の定型業務をAIで自動化するご支援を行っています。</p></div></div>
-      <a class="ef fade" href="sustainable/" style="grid-column:1/-1"><div class="th" style="background:linear-gradient(160deg,#2f7d4f,#11402a)">SUSTAINABLE<br>FES</div><div class="bd"><span class="s">環境に配慮したフェスづくり</span><h3>サステナブル・フェス ガイドライン</h3><p>会場選び、設営、出店者の調達、移動、フード、ごみ処理まで。フェスの各工程で環境への負荷を減らすための、Pavilitasの行動指針です。　→ 詳しく見る</p></div></a>
+      <div class="ef fade"><div class="th art-dx" data-ph="dx">MEGURI<br>MAP</div><div class="bd"><span class="s">来場者の回遊を生む</span><h3>めぐりマップ</h3><p>4か国語に対応したフェス会場のデジタル地図。出店者や見どころを探しやすくし、会場内の回遊を生みます。</p></div></div>
+      <div class="ef fade"><div class="th art-okt" data-ph="line">OFFICIAL<br>LINE</div><div class="bd"><span class="s">来場者とつながり続ける</span><h3>イベント公式LINE</h3><p>くじ、クーポン、ビール診断、会場地図を公式LINEに集約。来場者の満足度を高め、次回の集客につなげます。</p></div></div>
+      <div class="ef fade"><div class="th art-net" style="color:#0d1f52" data-ph="sales">SALES<br>GUARD</div><div class="bd"><span class="s">出店者精算の負担を減らす</span><h3>フェス売上ガード</h3><p>出店者の売上集計と精算を仕組み化。キャッシュレス決済とも連携し、運営側と出店者双方の手間を減らします。</p></div></div>
+      <div class="ef fade"><div class="th art-wine" data-ph="ai">AI &amp; DX</div><div class="bd"><span class="s">イベント会社の業務を変える</span><h3>イベント主催者向けAI導入</h3><p>出店者募集・書類回収・告知物の制作など、イベント運営の定型業務をAIで自動化するご支援を行っています。</p></div></div>
+      <a class="ef fade" href="sustainable/" style="grid-column:1/-1"><div class="th" style="background:linear-gradient(160deg,#2f7d4f,#11402a)" data-ph="eco">SUSTAINABLE<br>FES</div><div class="bd"><span class="s">環境に配慮したフェスづくり</span><h3>サステナブル・フェス ガイドライン</h3><p>会場選び、設営、出店者の調達、移動、フード、ごみ処理まで。フェスの各工程で環境への負荷を減らすための、Pavilitasの行動指針です。　→ 詳しく見る</p></div></a>
     </div>
   </div>
 </section>
@@ -804,8 +808,8 @@ section{padding:64px 0}
   <div class="wrap">
     <div class="sh fade"><span class="e">PROJECT</span><span class="j">実績紹介</span></div>
     <div class="pj-feat">
-      <article class="pf fade"><div class="th art-okt"><span class="big">EBINA<br>CRAFT BEER STREET</span></div><div class="bd"><span class="no">PROJECT 01</span><h3>海老名クラフトビアストリート</h3><p class="sub">海老名で初めてのクラフトビールフェスを、まるごとプロデュース</p><p>小田急SCディベロップメントさま主催のクラフトビールフェスを、企画から出店者手配・運営まで一貫してプロデュースしました。テスト開催ながら周辺地域からも反響を呼び、約18,000人が来場しました。</p><div class="tags"><span>#受託制作</span><span>#クラフトビール</span><span>#商業施設</span></div></div></article>
-      <article class="pf fade"><div class="th art-kotatsu"><span class="big">KOTATSU<br>de GOURMET FES</span></div><div class="bd"><span class="no">PROJECT 02</span><h3>こたつdeグルメフェス</h3><p class="sub">海の見える公園に、こたつが並ぶ冬のフェス</p><p>みなとみらいの海辺にこたつを並べ、音楽とグルメを楽しむ自社企画のフェス。こたつをメインコンテンツにした新しい冬の過ごし方として、フジテレビ、TBS、毎日新聞、朝日新聞などに取り上げられました。</p><div class="tags"><span>#自社主催</span><span>#メディア掲載</span><span>#横浜</span></div></div></article>
+      <article class="pf fade"><div class="th art-okt" data-ph="okt"><span class="big">EBINA<br>CRAFT BEER STREET</span></div><div class="bd"><span class="no">PROJECT 01</span><h3>海老名クラフトビアストリート</h3><p class="sub">海老名で初めてのクラフトビールフェスを、まるごとプロデュース</p><p>小田急SCディベロップメントさま主催のクラフトビールフェスを、企画から出店者手配・運営まで一貫してプロデュースしました。テスト開催ながら周辺地域からも反響を呼び、約18,000人が来場しました。</p><div class="tags"><span>#受託制作</span><span>#クラフトビール</span><span>#商業施設</span></div></div></article>
+      <article class="pf fade"><div class="th art-kotatsu" data-ph="kotatsu"><span class="big">KOTATSU<br>de GOURMET FES</span></div><div class="bd"><span class="no">PROJECT 02</span><h3>こたつdeグルメフェス</h3><p class="sub">海の見える公園に、こたつが並ぶ冬のフェス</p><p>みなとみらいの海辺にこたつを並べ、音楽とグルメを楽しむ自社企画のフェス。こたつをメインコンテンツにした新しい冬の過ごし方として、フジテレビ、TBS、毎日新聞、朝日新聞などに取り上げられました。</p><div class="tags"><span>#自社主催</span><span>#メディア掲載</span><span>#横浜</span></div></div></article>
     </div>
     <div class="pj-list">
       <div class="pl fade"><span class="c">受託制作</span><h4>EBINA CURRY&amp;SPICE FESTIVAL</h4><p>ファミリー層向けのカレーフェス。約17,000人が来場。</p></div>
@@ -956,12 +960,12 @@ section{padding:64px 0}
 
 <script>
 // photo slots: add file names (without .jpg) placed in assets/photos/ to switch artwork to real photos
-(function(){const PHOTOS=["kotatsu"];if(!PHOTOS.length)return;const ov='linear-gradient(180deg,rgba(8,20,54,.05),rgba(8,20,54,.6)),';
-document.querySelectorAll('.th').forEach(t=>{const k=t.dataset.ph||(([...t.classList].find(c=>c.indexOf('art-')===0)||'').slice(4));if(PHOTOS.includes(k)){t.style.backgroundImage=ov+'url(assets/photos/'+k+'.jpg)';t.classList.add('has-ph')}});
+(function(){const PHOTOS=["kotatsu"],ART=["okt","tw","xmas","curry","wine","dx","net","sponsor","line","sales","ai","eco"];
+document.querySelectorAll('.th[data-ph]').forEach(t=>{const k=t.dataset.ph;if(PHOTOS.includes(k)){t.style.backgroundImage='linear-gradient(180deg,rgba(8,20,54,.05),rgba(8,20,54,.6)),url(assets/photos/'+k+'.jpg)';t.classList.add('has-ph')}else if(ART.includes(k)){t.style.backgroundImage='linear-gradient(90deg,rgba(8,20,54,.38),rgba(8,20,54,0) 62%),url(assets/photos/'+k+'.svg)';t.classList.add('has-ph','has-art')}});
 if(PHOTOS.includes('hero')){const h=document.querySelector('.hero');h.style.backgroundImage='linear-gradient(90deg,rgba(8,20,54,.88),rgba(13,31,82,.55)),url(assets/photos/hero.jpg)';h.classList.add('has-ph')}})();
 // media marquee: duplicate track for seamless loop
 // real logos: put assets/media/mNN.png and list the ids here (m01 = first TV item ... m46 = last WEB item)
-(function(){const LOGOS=["m01","m02","m03","m04","m05","m06","m07","m08","m09","m10","m11","m12","m13","m15","m16","m18","m19","m20","m22","m23","m24","m26","m28","m34","m37","m38","m39","m43","m45","m46"];document.querySelectorAll('.mq-t a,.mq-t .mq-i').forEach((el,i)=>{const k='m'+String(i+1).padStart(2,'0');el.dataset.lg=k;if(LOGOS.includes(k)){const n=el.textContent;el.innerHTML='<img src="assets/media/'+k+'.png" alt="'+n+'">';el.title=n;el.classList.add('lg')}})})();
+(function(){const LOGOS=[];document.querySelectorAll('.mq-t a,.mq-t .mq-i').forEach((el,i)=>{const k='m'+String(i+1).padStart(2,'0');el.dataset.lg=k;if(LOGOS.includes(k)){const n=el.textContent;el.innerHTML='<img src="assets/media/'+k+'.png" alt="'+n+'">';el.title=n;el.classList.add('lg')}})})();
 document.querySelectorAll('.mq-t').forEach(t=>{t.innerHTML+=t.innerHTML;});
 (function(){const f=()=>document.body.classList.toggle('fab-low',scrollY>260);addEventListener('scroll',f,{passive:true});f()})();
 // emblem petals (8 scallops like the logo)
