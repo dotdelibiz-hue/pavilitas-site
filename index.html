@@ -403,6 +403,20 @@ html.ld-on{overflow:hidden}
 @keyframes ldCap{0%{opacity:0}25%,70%{opacity:1}100%{opacity:0}}
 @keyframes ldEnd{to{opacity:0;visibility:hidden}}
 
+/* loader v2: sacred mirror on its stand */
+.ld-mir{transform-origin:50% 50%;animation:ldRise .9s cubic-bezier(.2,.8,.2,1) both,ldOut .35s 3.15s forwards}
+.ld-face{opacity:1;animation:none}
+.ld-deco{opacity:1;animation:ldOut .5s 1.85s forwards}
+.ld-stand{animation:ldDrop .6s 1.75s cubic-bezier(.5,0,.8,.4) forwards}
+.ld-rays{opacity:0;transform-origin:100px 100px;animation:ldRay 2.4s .35s linear forwards}
+.ld-gleam{animation:ldGleam .9s .9s cubic-bezier(.4,0,.2,1) forwards}
+.ld-gleam.g2{animation-delay:1s}
+.ld-knob{animation:ldPop .5s 1.85s cubic-bezier(.3,1.5,.5,1) forwards}
+.ld-star{animation-delay:1.85s}
+.ld-disk,.ld-ring{animation-delay:1.9s}
+@keyframes ldRise{from{opacity:0;transform:translateY(14px) scale(.94)}to{opacity:1;transform:none}}
+@keyframes ldDrop{to{opacity:0;transform:translateY(16px)}}
+@keyframes ldRay{0%{opacity:0;transform:rotate(0)}25%{opacity:.75}65%{opacity:.75}100%{opacity:0;transform:rotate(24deg)}}
 /* ===== tighter vertical rhythm ===== */
 body{line-height:1.8}
 section{padding:80px 0}
@@ -500,6 +514,20 @@ section{padding:64px 0}
 }
 .mq-t .lg{padding:3px 12px;background:#fff!important;border:0!important}
 .mq-t .lg img{height:22px;width:auto;max-width:150px;object-fit:contain;display:block}
+/* mobile first view: declutter */
+@media (max-width:760px){
+  .hero .garland,.hero .cheers,.hero .scroll{display:none}
+  .hero .lights b:nth-child(n+11){display:none}
+  .hero .motif{opacity:.28}
+  .hero .kicker{font-size:10px;letter-spacing:.22em;white-space:nowrap}
+  .hero .lead{font-size:13px;line-height:1.8;margin-top:14px}
+  .hero .lead br{display:none}
+  .hero .copy{top:calc(50% - 70px);right:5vw}
+  .mq{height:70px}.mq-lb{display:none}.mq-rows{gap:6px}
+  .hero-news{bottom:70px}
+  .mq-c{margin-left:12px}
+  .menu-fab{left:auto!important;right:14px!important;bottom:18px!important;width:60px!important;height:60px!important;font-size:11px!important}
+}
 /* ===== photo slots ===== */
 .th.has-ph{background-size:cover!important;background-position:center!important}
 .th.has-ph::before,.th.has-ph::after{display:none!important}
@@ -515,23 +543,23 @@ section{padding:64px 0}
       <defs>
         <radialGradient id="ldg" cx="36%" cy="30%" r="85%"><stop offset="0" stop-color="#fff7d6"/><stop offset=".42" stop-color="#e3b530"/><stop offset="1" stop-color="#9c7410"/></radialGradient>
         <mask id="ldm"><circle cx="100" cy="100" r="81" fill="#fff"/><g fill="#000"><circle cx="130.61" cy="26.09" r="27"/><circle cx="173.91" cy="69.39" r="27"/><circle cx="173.91" cy="130.61" r="27"/><circle cx="130.61" cy="173.91" r="27"/><circle cx="69.39" cy="173.91" r="27"/><circle cx="26.09" cy="130.61" r="27"/><circle cx="26.09" cy="69.39" r="27"/><circle cx="69.39" cy="26.09" r="27"/></g></mask>
-        <clipPath id="ldc"><circle cx="100" cy="100" r="80"/></clipPath>
+        <linearGradient id="ldw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c9982c"/><stop offset="1" stop-color="#6b4a10"/></linearGradient><linearGradient id="ldr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f1d06a"/><stop offset=".5" stop-color="#a87a14"/><stop offset="1" stop-color="#e0b53c"/></linearGradient><clipPath id="ldc"><circle cx="100" cy="100" r="80"/></clipPath>
       </defs>
+      <g class="ld-rays" stroke="#f3dc92" stroke-width="1.2" stroke-linecap="round"><line x1="100.0" y1="-6.0" x2="100.0" y2="-50.0"/><line x1="127.4" y1="-2.4" x2="134.2" y2="-27.5"/><line x1="153.0" y1="8.2" x2="175.0" y2="-29.9"/><line x1="175.0" y1="25.0" x2="193.3" y2="6.7"/><line x1="191.8" y1="47.0" x2="229.9" y2="25.0"/><line x1="202.4" y1="72.6" x2="227.5" y2="65.8"/><line x1="206.0" y1="100.0" x2="250.0" y2="100.0"/><line x1="202.4" y1="127.4" x2="227.5" y2="134.2"/><line x1="191.8" y1="153.0" x2="229.9" y2="175.0"/><line x1="175.0" y1="175.0" x2="193.3" y2="193.3"/><line x1="153.0" y1="191.8" x2="175.0" y2="229.9"/><line x1="127.4" y1="202.4" x2="134.2" y2="227.5"/><line x1="100.0" y1="206.0" x2="100.0" y2="250.0"/><line x1="72.6" y1="202.4" x2="65.8" y2="227.5"/><line x1="47.0" y1="191.8" x2="25.0" y2="229.9"/><line x1="25.0" y1="175.0" x2="6.7" y2="193.3"/><line x1="8.2" y1="153.0" x2="-29.9" y2="175.0"/><line x1="-2.4" y1="127.4" x2="-27.5" y2="134.2"/><line x1="-6.0" y1="100.0" x2="-50.0" y2="100.0"/><line x1="-2.4" y1="72.6" x2="-27.5" y2="65.8"/><line x1="8.2" y1="47.0" x2="-29.9" y2="25.0"/><line x1="25.0" y1="25.0" x2="6.7" y2="6.7"/><line x1="47.0" y1="8.2" x2="25.0" y2="-29.9"/><line x1="72.6" y1="-2.4" x2="65.8" y2="-27.5"/></g>
+      <g class="ld-stand">
+        <path d="M178.01 160.95A99 99 0 0 1 21.99 160.95L13.32 167.72A110 110 0 0 0 186.68 167.72Z" fill="url(#ldw)" stroke="#f3dc92" stroke-width=".8"/>
+        <path d="M91 208h18l3 14H88z" fill="url(#ldw)" stroke="#f3dc92" stroke-width=".8"/>
+        <path d="M38 246q-15-1-13-13 2-11 16-9 3-11 19-9 12-8 40-8t40 8q16-2 19 9 14-2 16 9 2 12-13 13z" fill="url(#ldw)" stroke="#f3dc92" stroke-width=".8"/>
+        <path d="M52 236q-8-1-6-7t10-3M148 236q8-1 6-7t-10-3M84 236q-6-8 4-10M116 236q6-8-4-10" fill="none" stroke="#f3dc92" stroke-width=".8" opacity=".7"/>
+      </g>
       <circle class="ld-disk" cx="100" cy="100" r="100" fill="#16317a"/>
       <circle class="ld-ring" cx="100" cy="100" r="88.5" fill="none" stroke="#e3b530" stroke-width="2.6"/>
+      <g class="ld-deco"><circle cx="100" cy="100" r="96" fill="url(#ldr)"/><circle cx="100" cy="100" r="96" fill="none" stroke="#fff3c4" stroke-width=".8" opacity=".8"/><circle cx="100" cy="100" r="81.5" fill="none" stroke="#7a5a0c" stroke-width="1.2"/></g>
       <circle class="ld-face" cx="100" cy="100" r="80" fill="url(#ldg)"/>
-      <g clip-path="url(#ldc)"><polygon class="ld-gleam" points="-50,0 -18,0 -58,200 -90,200" fill="rgba(255,255,255,.8)"/></g>
-      <g class="ld-deco" fill="none" stroke="#f3dc92" stroke-width="1.4" stroke-linecap="round">
-        <path class="ld-s" d="M100.00 16.00A38 38 0 0 1 159.40 40.60A38 38 0 0 1 184.00 100.00A38 38 0 0 1 159.40 159.40A38 38 0 0 1 100.00 184.00A38 38 0 0 1 40.60 159.40A38 38 0 0 1 16.00 100.00A38 38 0 0 1 40.60 40.60A38 38 0 0 1 100.00 16.00Z"/>
-        <circle class="ld-s" cx="100" cy="100" r="80"/>
-        <circle class="ld-s" cx="100" cy="100" r="60"/>
-        <circle class="ld-s" cx="100" cy="100" r="30"/>
-        <g class="ld-dots" fill="#f3dc92" stroke="none"><circle cx="117.60" cy="57.50" r="2.2"/><circle cx="142.50" cy="82.40" r="2.2"/><circle cx="142.50" cy="117.60" r="2.2"/><circle cx="117.60" cy="142.50" r="2.2"/><circle cx="82.40" cy="142.50" r="2.2"/><circle cx="57.50" cy="117.60" r="2.2"/><circle cx="57.50" cy="82.40" r="2.2"/><circle cx="82.40" cy="57.50" r="2.2"/></g>
-      </g>
+      <g clip-path="url(#ldc)"><polygon class="ld-gleam" points="-50,0 -18,0 -58,200 -90,200" fill="rgba(255,255,255,.85)"/><polygon class="ld-gleam g2" points="-96,0 -88,0 -128,200 -136,200" fill="rgba(255,255,255,.6)"/></g>
       <g class="ld-star"><circle cx="100" cy="100" r="81" fill="#16317a" mask="url(#ldm)"/></g>
       <circle class="ld-knob" cx="100" cy="100" r="13.5" fill="#e3b530"/>
     </svg>
-    <p class="ld-cap">八咫鏡</p>
   </div>
 </div>
 <script>(function(){var l=document.getElementById('ld'),k='pvIntro';try{if(sessionStorage.getItem(k)||matchMedia('(prefers-reduced-motion:reduce)').matches){l.remove();return}sessionStorage.setItem(k,1)}catch(e){}document.documentElement.classList.add('ld-on');function end(){document.documentElement.classList.remove('ld-on');l.classList.add('out');setTimeout(function(){l.remove()},600)}var t=setTimeout(end,3700);l.addEventListener('click',function(){clearTimeout(t);end()})})();</script>
@@ -791,7 +819,7 @@ section{padding:64px 0}
     <div class="fade">
       <div class="sh light"><span class="e">DNA</span><span class="j">Pavilitasの想い</span></div>
       <h3>集う。出会う。<br>心が動く時間が、<br><em>街の記憶</em>になる。</h3>
-      <p class="name-origin">PAVILITASという名前には、人が集まり祝う場所「パビリオン」をつくり続けたいという想いを込めています。エンブレムは、八咫鏡（やたのかがみ）をかたどっています。</p>
+      <p class="name-origin">PAVILITASという名前には、人が集まり祝う場所「パビリオン」をつくり続けたいという想いを込めています。</p>
     </div>
     <div class="vals">
       <div class="val fade"><span class="k">MISSION</span><h4>人が集う理由を、街につくる。</h4><p>週末に足を運びたくなる場所が、街を元気にする。私たちはイベントとメディアと広告で、人が集まる理由をつくり続けます。</p></div>
