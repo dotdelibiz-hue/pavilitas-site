@@ -585,6 +585,17 @@ section{padding:64px 0}
 .th.has-ph{background-size:cover!important;background-position:center!important}
 .th.has-ph::before,.th.has-ph::after{display:none!important}
 .hero.has-ph{background-size:cover;background-position:center}
+.sv-feature{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:28px;margin-top:2px;background:var(--navy-d);border:2px solid rgba(255,255,255,.12);padding:28px 36px;color:#fff;text-decoration:none;transition:background .4s}
+.sv-feature:hover{background:rgba(255,255,255,.06)}
+.sv-f-logo{display:flex;align-items:center;gap:12px;background:#faf8f3;border-radius:14px;padding:14px 22px;color:#1e1b18}
+.sv-f-logo svg{width:52px;height:52px;flex:none}
+.sv-f-name{font-size:26px;font-weight:900;letter-spacing:.06em;line-height:1.15;white-space:nowrap}
+.sv-f-name small{display:block;font-size:10px;font-weight:700;letter-spacing:.14em;color:#c4321a}
+.sv-f-body{display:flex;flex-direction:column;gap:4px;font-size:13px;line-height:1.9;color:rgba(255,255,255,.75)}
+.sv-f-tag{font-family:Cinzel,serif;color:var(--gold);font-size:12px;letter-spacing:.2em}
+.sv-f-body strong{font-size:18px;color:#fff;line-height:1.5}
+.sv-f-go{font-size:13px;font-weight:700;color:var(--gold);white-space:nowrap}
+@media(max-width:820px){.sv-feature{grid-template-columns:1fr;gap:16px;padding:26px 22px}.sv-f-logo{justify-self:start}}
 </style>
 </head>
 <body>
@@ -737,6 +748,11 @@ section{padding:64px 0}
         <svg class="ic" viewBox="0 0 54 54" fill="none" stroke="#e3b530" stroke-width="1.6"><circle cx="27" cy="27" r="6"/><circle cx="10" cy="12" r="4"/><circle cx="44" cy="12" r="4"/><circle cx="10" cy="42" r="4"/><circle cx="44" cy="42" r="4"/><path d="M13 15l9 8M41 15l-9 8M13 39l9-8M41 39l-9-8"/></svg>
         <h3>ネットワーク・リーシング<small>Network &amp; Leasing</small></h3><p>2,000を超える事業者、100以上のブルワリーとのネットワークで、出店者の手配や施設のリーシングを担います。</p></div>
     </div>
+    <a class="sv-feature fade" href="stall/">
+      <span class="sv-f-logo"><svg width="52" height="52" viewBox="0 0 48 48" role="img" aria-label="モビグルのマーク"><path d="M13 35l-2.5 8.5 9.5-7.5z" fill="#c4321a"/><rect x="8" y="9" width="32" height="27" rx="4" fill="#c4321a"/><path d="M6.5 8h7v6.5a3.5 3.5 0 0 1-7 0z" fill="#ffc533"/><path d="M13.5 8h7v6.5a3.5 3.5 0 0 1-7 0z" fill="#fffdf8"/><path d="M20.5 8h7v6.5a3.5 3.5 0 0 1-7 0z" fill="#ffc533"/><path d="M27.5 8h7v6.5a3.5 3.5 0 0 1-7 0z" fill="#fffdf8"/><path d="M34.5 8h7v6.5a3.5 3.5 0 0 1-7 0z" fill="#ffc533"/><rect x="5.5" y="6" width="37" height="3" rx="1.5" fill="#1e1b18"/><rect x="13" y="20.5" width="22" height="11" rx="2" fill="#fffdf8"/><path d="M15.5 25.6h8a4 4 0 0 1-8 0z" fill="#1e1b18"/><path d="M18 24.2v-1.4M21 24.2v-1.4" stroke="#1e1b18" stroke-width="1.1" stroke-linecap="round" fill="none"/><rect x="26" y="24.6" width="6.6" height="5.2" rx="0.8" fill="#1e1b18"/><path d="M27.7 24.6v-.9a1.6 1.6 0 0 1 3.2 0v.9" stroke="#1e1b18" stroke-width="1.1" fill="none"/></svg><span class="sv-f-name">モビグル<small>Mobility Gourmet</small></span></span>
+      <span class="sv-f-body"><span class="sv-f-tag">OUR SERVICE</span><strong>キッチンカー・屋台・物販の出店マッチング「モビグル」</strong><span>お店を呼びたい主催者・施設・デベロッパーさまと、出店先を探すお店をつなぎます。機材の手配から企画・運営まで、あわせてご相談いただけます。</span></span>
+      <span class="sv-f-go">サービスサイトへ →</span>
+    </a>
   </div>
 </section>
 
