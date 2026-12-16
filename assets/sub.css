@@ -6,7 +6,7 @@ a{color:inherit;text-decoration:none}img{max-width:100%;display:block}ul{list-st
 .wrap{width:min(1100px,92vw);margin:0 auto}
 .hd{position:fixed;inset:0 0 auto 0;height:76px;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);z-index:50;border-bottom:1px solid var(--line)}
 .hd .in{height:100%;display:flex;align-items:center;justify-content:space-between;padding:0 170px 0 28px}
-.hd .logo img{height:30px;width:auto}
+.hd .logo img{height:40px;width:auto}
 .hd nav{display:flex;gap:26px;font-size:13px;font-weight:500}
 .hd nav a:hover{color:var(--navy)}
 .corner-ct{position:fixed;top:0;right:0;width:140px;height:140px;border-radius:0 0 0 140px;background:var(--navy);color:#fff;z-index:60;display:flex;justify-content:flex-end;padding:40px 24px 0 0;font-family:Cinzel,serif;font-weight:700;letter-spacing:.14em;font-size:14px}
@@ -44,3 +44,5 @@ section{padding:64px 0}
 .ft nav{display:flex;gap:22px;flex-wrap:wrap;font-size:13px;opacity:.85}
 .ft .c{margin-top:40px;font-family:Cinzel,serif;font-size:11px;letter-spacing:.14em;opacity:.6}
 @media (max-width:900px){.hd nav{display:none}.hd .in{padding-right:120px}.corner-ct{width:104px;height:104px;padding:28px 14px 0 0;font-size:12px;border-radius:0 0 0 104px}.cards{grid-template-columns:1fr}section{padding:70px 0}}
+
+@media (max-width:900px){.hd .logo img{height:34px}}
