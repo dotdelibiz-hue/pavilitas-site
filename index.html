@@ -585,7 +585,21 @@ section{padding:64px 0}
 .th.has-ph{background-size:cover!important;background-position:center!important}
 .th.has-ph::before,.th.has-ph::after{display:none!important}
 .hero.has-ph{background-size:cover;background-position:center}
+
+/* language switcher */
+.lang-sw{display:flex;gap:2px;margin-left:18px;font-family:Cinzel,serif;font-size:11px;letter-spacing:.06em;flex-shrink:0}
+.lang-sw a{padding:4px 7px;border:1px solid transparent;border-radius:3px;color:var(--navy);line-height:1}
+.lang-sw a.on{border-color:var(--gold);color:var(--gold)}
+.lang-sw a:hover{background:rgba(0,0,0,.05)}
+.lang-m{display:none}
+@media(max-width:1080px){.gnav{bottom:auto!important;height:calc(100vh - 80px);height:calc(100dvh - 80px)}}
+@media(max-width:900px){.lang-sw{display:none}.lang-m{display:flex;flex-wrap:wrap;gap:8px;padding:22px 0 8px;width:100%}.lang-m a{padding:8px 14px;border:1px solid rgba(255,255,255,.3);border-radius:3px;font-size:13px;color:#fff}.lang-m a.on{border-color:var(--gold);color:var(--gold)}}
 </style>
+<link rel="alternate" hreflang="ja" href="https://pavilitas.co.jp/">
+<link rel="alternate" hreflang="en" href="https://pavilitas.co.jp/en/">
+<link rel="alternate" hreflang="de" href="https://pavilitas.co.jp/de/">
+<link rel="alternate" hreflang="zh-Hant" href="https://pavilitas.co.jp/zh/">
+<link rel="alternate" hreflang="x-default" href="https://pavilitas.co.jp/en/">
 </head>
 <body>
 <div class="ld" id="ld" aria-hidden="true">
@@ -630,7 +644,9 @@ section{padding:64px 0}
       <a class="lk" href="#news"><span>NEWS</span>新着情報</a>
       <a class="lk" href="#company"><span>COMPANY</span>会社案内</a>
       <a class="btn-ct" href="#contact">CONTACT</a>
+      <div class="lang-m"><a class="on" href="./">日本語</a><a href="en/">English</a><a href="de/">Deutsch</a><a href="zh/">中文</a></div>
     </nav>
+    <div class="lang-sw" aria-label="Language"><a class="on" href="./" lang="ja" hreflang="ja">JP</a><a href="en/" lang="en" hreflang="en">EN</a><a href="de/" lang="de" hreflang="de">DE</a><a href="zh/" lang="zh-Hant" hreflang="zh-Hant">中文</a></div>
     <button class="menu-btn" id="menuBtn" aria-label="メニュー"><i></i><i></i><i></i></button>
   </div>
 </header>
