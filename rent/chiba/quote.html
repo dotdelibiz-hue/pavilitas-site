@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="assets/img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<title>見積リスト・見積依頼｜フェスのレンタル千葉</title>
+<meta name="description" content="選んだ備品の概算料金を確認し、そのまま見積依頼を送信できます。">
+<meta property="og:title" content="見積リスト・見積依頼｜フェスのレンタル千葉">
+<meta property="og:description" content="選んだ備品の概算料金を確認し、そのまま見積依頼を送信できます。">
+<meta property="og:type" content="website">
+</head>
+<body data-page="quote">
+<div id="site-header"></div>
+<div class="phd"><div class="wrap"><p class="crumb"><a href="index.html">ホーム</a> ＞ 見積リスト</p><h1>見積リスト・見積依頼</h1></div></div>
+<form class="wrap qlayout" id="qform">
+  <div>
+    <div class="notice">表示金額は概算です。在庫・配送経路を確認のうえ、担当者から正式なお見積をお送りします（予約はまだ確定しません）。</div>
+    <table class="qtable"><thead><tr><th>商品</th><th style="text-align:right">数量</th><th style="text-align:right">小計（税別）</th><th></th></tr></thead><tbody id="qbody"></tbody></table>
+    <div style="display:flex;gap:10px;margin-top:14px;flex-wrap:wrap"><a class="btn btn-ghost" href="products.html">＋ 商品を追加する</a><button type="button" class="btn btn-ghost" id="print">印刷・PDF保存</button><button type="button" class="btn btn-ghost" id="clear" style="border-color:#b91c1c;color:#b91c1c">リストを空にする</button></div>
+
+    <h2 style="font-size:18px;color:var(--navy-d);margin:36px 0 14px">お客様情報</h2>
+    <div class="row2"><div class="field"><label>お名前<span class="req">必須</span></label><input name="name" required autocomplete="name"></div><div class="field"><label>団体・会社名</label><input name="org" autocomplete="organization"></div></div>
+    <div class="row2"><div class="field"><label>メールアドレス<span class="req">必須</span></label><input name="email" type="email" required autocomplete="email"></div><div class="field"><label>電話番号<span class="req">必須</span></label><input name="tel" type="tel" required autocomplete="tel"></div></div>
+    <div class="row2"><div class="field"><label>会場の市区町村<span class="req">必須</span></label><input name="city" id="city" list="cities" required placeholder="例：千葉市美浜区"><datalist id="cities"></datalist></div><div class="field"><label>会場名・住所</label><input name="venue" placeholder="例：〇〇公園 多目的広場"></div></div>
+    <div class="field"><label>イベント内容・ご要望</label><textarea name="message" placeholder="イベント名、想定来場者数、搬入可能時間、設営場所の状況（芝生・アスファルト等）など"></textarea></div>
+    <label class="chk"><input type="checkbox" required> <span><a href="company.html#privacy" style="text-decoration:underline">個人情報の取り扱い</a>と<a href="guide.html#terms" style="text-decoration:underline">レンタル約款</a>に同意します</span></label>
+  </div>
+  <aside class="panel">
+    <h2>ご利用条件</h2>
+    <div class="row2"><div class="field"><label>お届け日<span class="req">必須</span></label><input type="date" id="start" name="start" required></div><div class="field"><label>回収日<span class="req">必須</span></label><input type="date" id="end" name="end" required></div></div>
+    <p style="font-size:13px;color:var(--navy-d);margin:-6px 0 12px">レンタル期間：<b id="days"></b></p>
+    <div class="field"><label>配送エリア<span class="req">必須</span></label><select id="zone" name="zone" required></select></div>
+    <label class="chk"><input type="checkbox" id="setupReq" name="setup"> 設営・撤去スタッフを希望する</label>
+    <div class="sum" id="sum"></div>
+    <button class="btn btn-gold" id="submit" style="width:100%;margin-top:16px">この内容で見積を依頼する（請求書払い）</button>
+    <button type="button" class="btn btn-navy" id="pay" style="width:100%;margin-top:10px">カードで支払って予約する</button>
+    <p id="payNote" style="font-size:11px;color:var(--gray);margin-top:6px">Visa・Mastercard・JCB・American Express に対応。在庫を確保できなかった場合は全額返金します。設営スタッフ付きは見積後のお支払いになります。</p>
+    <p style="font-size:11px;color:var(--gray);margin-top:8px">お急ぎの方はお電話で：<a data-href-tel href="#" data-s="tel" style="color:var(--navy);font-weight:700"></a></p>
+  </aside>
+</form>
+<style>@media print{#site-header,#site-footer,.mbar,.phd .crumb,.btn,.rm,.chk,.field,.row2,h2+.row2,.notice{display:none!important}.qlayout{display:block}.panel{border:0;position:static}.qtable input{border:0}body{padding:0}}</style>
+<div id="site-footer"></div>
+<script src="assets/js/site-config.js"></script>
+<script src="data/products.js"></script>
+<script src="assets/js/icons.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

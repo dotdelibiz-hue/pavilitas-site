@@ -1,0 +1,449 @@
+{
+ "_note": "開催実績のある地域。出典：Google スプレッドシート「イベント会場リスト」地域別タブの『過去開催回数』が1以上の会場（2026-12-20取得）＋ Pavilitas公式サイトの開催実績。type: park / plaza / commercial / expo",
+ "areas": [
+  {
+   "id": "chiba",
+   "name": "千葉",
+   "pref": "千葉県",
+   "city": "千葉市",
+   "type": "park",
+   "venues": [
+    [
+     "千葉市中央公園",
+     7
+    ],
+    [
+     "千葉公園",
+     2
+    ],
+    [
+     "イオンモール幕張新都心",
+     1
+    ]
+   ],
+   "events": [
+    "千葉クリスマスマーケット",
+    "オクトーバーフェスト千葉",
+    "超級台湾屋台祭 幕張",
+    "こたつ屋台フェス in 千葉"
+   ],
+   "color": "#1d4fc4"
+  },
+  {
+   "id": "nagareyama",
+   "name": "流山",
+   "pref": "千葉県",
+   "city": "流山市",
+   "type": "plaza",
+   "venues": [
+    [
+     "流山おおたかの森駅南口 森のまち広場",
+     1
+    ]
+   ],
+   "events": [],
+   "color": "#2e8b57"
+  },
+  {
+   "id": "mito",
+   "name": "水戸",
+   "pref": "茨城県",
+   "city": "水戸市",
+   "type": "plaza",
+   "venues": [
+    [
+     "水戸駅南口・北口ペデストリアンデッキ",
+     5
+    ]
+   ],
+   "events": [
+    "角打ち日和",
+    "ワールドワインフェスティバル"
+   ],
+   "color": "#6b3fa0"
+  },
+  {
+   "id": "takasaki",
+   "name": "高崎",
+   "pref": "群馬県",
+   "city": "高崎市",
+   "type": "expo",
+   "venues": [
+    [
+     "Gメッセ群馬 屋外展示場",
+     1
+    ]
+   ],
+   "events": [
+    "オクトーバーフェスト高崎"
+   ],
+   "color": "#0f7c8c"
+  },
+  {
+   "id": "kofu",
+   "name": "甲府",
+   "pref": "山梨県",
+   "city": "甲府市",
+   "type": "plaza",
+   "venues": [
+    [
+     "よっちゃばれ広場",
+     2
+    ]
+   ],
+   "events": [
+    "オクトーバーフェスト甲府",
+    "超級台湾屋台祭 甲府"
+   ],
+   "color": "#7a4b9e"
+  },
+  {
+   "id": "karuizawa",
+   "name": "軽井沢",
+   "pref": "長野県",
+   "city": "軽井沢町",
+   "type": "commercial",
+   "venues": [
+    [
+     "軽井沢・プリンスショッピングプラザ",
+     1
+    ]
+   ],
+   "events": [],
+   "color": "#3a6b35"
+  },
+  {
+   "id": "yokohama",
+   "name": "横浜",
+   "pref": "神奈川県",
+   "city": "横浜市",
+   "type": "park",
+   "venues": [
+    [
+     "臨港パーク",
+     8
+    ],
+    [
+     "クイーンズパーク（みなとみらい）",
+     2
+    ],
+    [
+     "象の鼻パーク",
+     1
+    ],
+    [
+     "日本丸メモリアルパーク",
+     1
+    ]
+   ],
+   "events": [
+    "こたつdeグルメフェス",
+    "みなとみらいフェスティバル",
+    "カレーフェスティバル（みなとみらい）"
+   ],
+   "color": "#0a3d91"
+  },
+  {
+   "id": "kawasaki",
+   "name": "川崎",
+   "pref": "神奈川県",
+   "city": "川崎市",
+   "type": "plaza",
+   "venues": [
+    [
+     "川崎フェス広場",
+     5
+    ],
+    [
+     "武蔵小杉 こすぎコアパーク",
+     4
+    ],
+    [
+     "川崎駅前（ルフロン前）",
+     1
+    ]
+   ],
+   "events": [],
+   "color": "#00a0b0"
+  },
+  {
+   "id": "fujisawa",
+   "name": "藤沢",
+   "pref": "神奈川県",
+   "city": "藤沢市",
+   "type": "plaza",
+   "venues": [
+    [
+     "藤沢駅北口 サンパール広場",
+     7
+    ],
+    [
+     "湘南T-SITE",
+     3
+    ]
+   ],
+   "events": [],
+   "color": "#0b8fd1"
+  },
+  {
+   "id": "chigasaki",
+   "name": "茅ヶ崎",
+   "pref": "神奈川県",
+   "city": "茅ヶ崎市",
+   "type": "park",
+   "venues": [
+    [
+     "茅ヶ崎市役所前広場",
+     1
+    ],
+    [
+     "茅ヶ崎中央公園",
+     1
+    ]
+   ],
+   "events": [],
+   "color": "#e08a00"
+  },
+  {
+   "id": "ebina",
+   "name": "海老名",
+   "pref": "神奈川県",
+   "city": "海老名市",
+   "type": "park",
+   "venues": [
+    [
+     "海老名中央公園",
+     3
+    ],
+    [
+     "海老名駅西口中心広場",
+     2
+    ]
+   ],
+   "events": [
+    "海老名クラフトビールフェス",
+    "カレーフェスティバル（海老名）"
+   ],
+   "color": "#5a7d1a"
+  },
+  {
+   "id": "machida",
+   "name": "町田",
+   "pref": "東京都",
+   "city": "町田市",
+   "type": "park",
+   "venues": [
+    [
+     "町田シバヒロ",
+     5
+    ],
+    [
+     "野津田公園",
+     1
+    ]
+   ],
+   "events": [
+    "町田カレーフェスティバル"
+   ],
+   "color": "#c25e00"
+  },
+  {
+   "id": "hachioji",
+   "name": "八王子",
+   "pref": "東京都",
+   "city": "八王子市",
+   "type": "plaza",
+   "venues": [
+    [
+     "八王子えきまえテラス",
+     1
+    ]
+   ],
+   "events": [
+    "カレーフェスティバル（八王子）"
+   ],
+   "color": "#8a5a2b"
+  },
+  {
+   "id": "tachikawa",
+   "name": "立川",
+   "pref": "東京都",
+   "city": "立川市",
+   "type": "plaza",
+   "venues": [
+    [
+     "立飛駅前広場",
+     2
+    ],
+    [
+     "高松駅前広場",
+     2
+    ],
+    [
+     "立飛アリーナ前",
+     1
+    ]
+   ],
+   "events": [],
+   "color": "#007f6e"
+  },
+  {
+   "id": "koganei",
+   "name": "小金井",
+   "pref": "東京都",
+   "city": "小金井市",
+   "type": "plaza",
+   "venues": [
+    [
+     "小金井フェスティバルコート",
+     2
+    ]
+   ],
+   "events": [],
+   "color": "#4caf50"
+  },
+  {
+   "id": "takanawa",
+   "name": "高輪",
+   "pref": "東京都",
+   "city": "港区",
+   "type": "park",
+   "venues": [
+    [
+     "高輪ゲートウェイパーク",
+     1
+    ]
+   ],
+   "events": [
+    "オクトーバーフェスト TAKANAWA GATEWAY CITY"
+   ],
+   "color": "#1b2a5e"
+  },
+  {
+   "id": "nakano",
+   "name": "中野",
+   "pref": "東京都",
+   "city": "中野区",
+   "type": "park",
+   "venues": [
+    [
+     "中野四季の森公園",
+     1
+    ]
+   ],
+   "events": [],
+   "color": "#d9a400"
+  },
+  {
+   "id": "ueno",
+   "name": "上野・御徒町",
+   "pref": "東京都",
+   "city": "台東区",
+   "type": "plaza",
+   "venues": [
+    [
+     "御徒町パンダ広場",
+     3
+    ],
+    [
+     "上野公園 噴水前広場",
+     1
+    ]
+   ],
+   "events": [
+    "超級台湾屋台祭 御徒町"
+   ],
+   "color": "#2f7d32"
+  },
+  {
+   "id": "ikebukuro",
+   "name": "池袋",
+   "pref": "東京都",
+   "city": "豊島区",
+   "type": "park",
+   "venues": [
+    [
+     "中池袋公園",
+     1
+    ]
+   ],
+   "events": [],
+   "color": "#9c27b0"
+  },
+  {
+   "id": "saitama",
+   "name": "さいたま",
+   "pref": "埼玉県",
+   "city": "さいたま市",
+   "type": "park",
+   "venues": [
+    [
+     "鐘塚公園",
+     1
+    ]
+   ],
+   "events": [],
+   "color": "#ef7d00"
+  },
+  {
+   "id": "kawaguchi",
+   "name": "川口",
+   "pref": "埼玉県",
+   "city": "川口市",
+   "type": "plaza",
+   "venues": [
+    [
+     "川口駅東口 キュポ・ラ広場",
+     4
+    ]
+   ],
+   "events": [],
+   "color": "#455a9e"
+  },
+  {
+   "id": "shizuoka",
+   "name": "静岡",
+   "pref": "静岡県",
+   "city": "静岡市",
+   "type": "expo",
+   "venues": [
+    [
+     "グランシップ広場",
+     1
+    ]
+   ],
+   "events": [],
+   "color": "#00897b"
+  },
+  {
+   "id": "utsunomiya",
+   "name": "宇都宮",
+   "pref": "栃木県",
+   "city": "宇都宮市",
+   "type": "plaza",
+   "venues": [
+    [
+     "バンバ市民広場",
+     1
+    ]
+   ],
+   "events": [],
+   "color": "#5e35b1"
+  },
+  {
+   "id": "oyama",
+   "name": "小山",
+   "pref": "栃木県",
+   "city": "小山市",
+   "type": "park",
+   "venues": [
+    [
+     "小山御殿広場",
+     1
+    ]
+   ],
+   "events": [],
+   "color": "#795548"
+  }
+ ]
+}
