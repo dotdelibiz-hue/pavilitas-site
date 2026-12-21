@@ -2,45 +2,110 @@
 <!--
   2026-12-21 regenerated from this repository.
   2026-12-21: /recruit/ and /sponsor/ (ja) added to this repository.
-  NOTE: The production site still has URLs that are not in this repository (e.g. /en/recruit/, /de/recruit/, /zh/recruit/, /cn/recruit/, /cn/).
-  Merge them from the production sitemap.xml before deploying, or they will drop out of the sitemap.
+  2026-12-22: Production-only URLs resolved. /cn/, /en/recruit/, /de/recruit/, /zh/recruit/, /cn/recruit/
+              are now in this repository, so every URL listed here exists in the repo (no production-only URLs remain).
 -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://pavilitas.co.jp/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://pavilitas.co.jp/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://pavilitas.co.jp/en/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://pavilitas.co.jp/de/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://pavilitas.co.jp/zh/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://pavilitas.co.jp/cn/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pavilitas.co.jp/en/"/>
   </url>
   <url>
     <loc>https://pavilitas.co.jp/en/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://pavilitas.co.jp/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://pavilitas.co.jp/en/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://pavilitas.co.jp/de/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://pavilitas.co.jp/zh/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://pavilitas.co.jp/cn/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pavilitas.co.jp/en/"/>
   </url>
   <url>
     <loc>https://pavilitas.co.jp/de/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://pavilitas.co.jp/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://pavilitas.co.jp/en/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://pavilitas.co.jp/de/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://pavilitas.co.jp/zh/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://pavilitas.co.jp/cn/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pavilitas.co.jp/en/"/>
   </url>
   <url>
     <loc>https://pavilitas.co.jp/zh/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://pavilitas.co.jp/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://pavilitas.co.jp/en/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://pavilitas.co.jp/de/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://pavilitas.co.jp/zh/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://pavilitas.co.jp/cn/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pavilitas.co.jp/en/"/>
+  </url>
+  <url>
+    <loc>https://pavilitas.co.jp/cn/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pavilitas.co.jp/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pavilitas.co.jp/en/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pavilitas.co.jp/de/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://pavilitas.co.jp/zh/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://pavilitas.co.jp/cn/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pavilitas.co.jp/en/"/>
+  </url>
+
+  <url>
+    <loc>https://pavilitas.co.jp/recruit/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pavilitas.co.jp/recruit/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pavilitas.co.jp/en/recruit/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pavilitas.co.jp/de/recruit/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://pavilitas.co.jp/zh/recruit/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://pavilitas.co.jp/cn/recruit/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pavilitas.co.jp/en/recruit/"/>
+  </url>
+  <url>
+    <loc>https://pavilitas.co.jp/en/recruit/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pavilitas.co.jp/recruit/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pavilitas.co.jp/en/recruit/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pavilitas.co.jp/de/recruit/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://pavilitas.co.jp/zh/recruit/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://pavilitas.co.jp/cn/recruit/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pavilitas.co.jp/en/recruit/"/>
+  </url>
+  <url>
+    <loc>https://pavilitas.co.jp/de/recruit/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pavilitas.co.jp/recruit/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pavilitas.co.jp/en/recruit/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pavilitas.co.jp/de/recruit/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://pavilitas.co.jp/zh/recruit/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://pavilitas.co.jp/cn/recruit/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pavilitas.co.jp/en/recruit/"/>
+  </url>
+  <url>
+    <loc>https://pavilitas.co.jp/zh/recruit/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pavilitas.co.jp/recruit/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pavilitas.co.jp/en/recruit/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pavilitas.co.jp/de/recruit/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://pavilitas.co.jp/zh/recruit/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://pavilitas.co.jp/cn/recruit/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pavilitas.co.jp/en/recruit/"/>
+  </url>
+  <url>
+    <loc>https://pavilitas.co.jp/cn/recruit/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pavilitas.co.jp/recruit/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pavilitas.co.jp/en/recruit/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pavilitas.co.jp/de/recruit/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://pavilitas.co.jp/zh/recruit/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://pavilitas.co.jp/cn/recruit/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pavilitas.co.jp/en/recruit/"/>
   </url>
 
   <url><loc>https://pavilitas.co.jp/services/</loc><lastmod>2026-12-21</lastmod></url>
@@ -51,7 +116,8 @@
   <url><loc>https://pavilitas.co.jp/services/sponsorship/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://pavilitas.co.jp/services/vendors/</loc><lastmod>2026-12-21</lastmod></url>
 
-  <url><loc>https://pavilitas.co.jp/works/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://pavilitas.co.jp/works/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://pavilitas.co.jp/works/kotatsu-yatai-fes-hanayashiki/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://pavilitas.co.jp/works/ebina-craft-beer-street/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://pavilitas.co.jp/works/kotatsu-de-gourmet-fes/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://pavilitas.co.jp/works/ebina-curry-spice-festival/</loc><lastmod>2026-12-21</lastmod></url>
@@ -67,9 +133,9 @@
   <url><loc>https://pavilitas.co.jp/taiwan/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://pavilitas.co.jp/sustainable/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://pavilitas.co.jp/sponsor/</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://pavilitas.co.jp/recruit/</loc><lastmod>2026-12-21</lastmod></url>
 
-  <url><loc>https://pavilitas.co.jp/news/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://pavilitas.co.jp/news/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://pavilitas.co.jp/news/kotatsu-yatai-fes-hanayashiki-2026/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://pavilitas.co.jp/news/corporate-site-launch/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://pavilitas.co.jp/news/recruit-2027-exhibitors-sponsors/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://pavilitas.co.jp/news/chiba-christmas-market-2026/</loc><lastmod>2026-12-21</lastmod></url>
