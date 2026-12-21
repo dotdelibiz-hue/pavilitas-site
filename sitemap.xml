@@ -1,7 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
   2026-12-21 regenerated from this repository.
-  NOTE: The production site has URLs that are not in this repository (e.g. /recruit/, /en/recruit/).
+  2026-12-21: /recruit/ and /sponsor/ (ja) added to this repository.
+  NOTE: The production site still has URLs that are not in this repository (e.g. /en/recruit/, /de/recruit/, /zh/recruit/, /cn/recruit/, /cn/).
   Merge them from the production sitemap.xml before deploying, or they will drop out of the sitemap.
 -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
@@ -65,6 +66,8 @@
   <url><loc>https://pavilitas.co.jp/oktoberfest/takasaki-2026/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://pavilitas.co.jp/taiwan/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://pavilitas.co.jp/sustainable/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://pavilitas.co.jp/sponsor/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://pavilitas.co.jp/recruit/</loc><lastmod>2026-12-21</lastmod></url>
 
   <url><loc>https://pavilitas.co.jp/news/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://pavilitas.co.jp/news/corporate-site-launch/</loc><lastmod>2026-12-21</lastmod></url>
